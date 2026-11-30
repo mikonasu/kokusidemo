@@ -1,0 +1,3288 @@
+[
+  {
+    "id": "A01",
+    "subject": "解剖学",
+    "disease": "鉄欠乏性貧血",
+    "group": "anemia",
+    "difficulty": "基礎",
+    "tags": [
+      "生理学",
+      "病理学概論",
+      "臨床医学各論"
+    ],
+    "prompt": "ヘモグロビン（Hb：酸素と結び付くタンパク質）を内部に多く含む血球はどれか。",
+    "options": [
+      "白血球",
+      "赤血球",
+      "血小板",
+      "単球"
+    ],
+    "answer": 1,
+    "decisive": "Hbは赤血球の中に含まれ、酸素を運びます。",
+    "mechanism": {
+      "anatomy": "血管内を流れる赤血球（せっけっきゅう）には、ヘモグロビン（Hb）というタンパク質が含まれています。Hbは酸素と結合し、全身に酸素を運ぶ役割を担います。",
+      "physiology": "赤血球は肺で酸素を受け取り、全身の組織に届けます。酸素と結合するHbを作るには、鉄が必要です。",
+      "pathology": "鉄欠乏性貧血（てつけつぼうせいひんけつ）では、鉄が不足してHbを十分に作れなくなります。そのため、血液が運べる酸素の量が減ります。",
+      "clinical": "全身に届く酸素が不足すると、身体を動かすために必要なエネルギーを作りにくくなります。その結果、疲れやすさや息切れが現れることがあります。"
+    },
+    "flow": "鉄を使ってHbを作る → 酸素を全身に運ぶ ／ 鉄が不足する → Hbが減る → 運べる酸素が減る → 疲れやすさ・息切れ",
+    "optionExplanations": [
+      "白血球（はっけっきゅう）は、病原体などから身体を守る血球です。Hbを使って酸素を運ぶ役割は赤血球が担います。",
+      "Hbは赤血球の中に含まれ、酸素を運びます。",
+      "血小板（けっしょうばん）は、傷ついた血管に集まって出血を止めます。Hbを多く含むのは赤血球です。",
+      "単球（たんきゅう）は白血球の一種で、異物を取り込むなどの働きがあります。酸素を運ぶ赤血球とは役割が異なります。"
+    ],
+    "sources": [
+      {
+        "title": "血液の基礎知識",
+        "publisher": "日本赤十字社",
+        "section": "「赤血球」「血小板」「血漿」「白血球」",
+        "url": "https://www.jrc.or.jp/mr/relate/knowledge/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "貧血の原因は？",
+        "publisher": "国立長寿医療研究センター",
+        "section": "本文冒頭・1）鉄欠乏性貧血",
+        "url": "https://www.ncgg.go.jp/hospital/navi/11.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "鉄欠乏性貧血、その他の造血因子不足による貧血",
+        "publisher": "慶應義塾大学病院 KOMPAS",
+        "section": "「原因と症状」「診断」「その他の貧血因子不足による貧血」",
+        "url": "https://kompas.hosp.keio.ac.jp/disease/000022/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "5．鉄欠乏性貧血の治療指針",
+        "publisher": "日本内科学会雑誌 99巻6号（2010）",
+        "section": "抄録：小球性貧血・フェリチン低値の診断的意義（pp.1220–1225掲載）",
+        "url": "https://www.jstage.jst.go.jp/article/naika/99/6/99_1220/_article/-char/ja/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病とは",
+        "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+        "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "解剖学 1-B-b① 支持組織／結合組織（血液とリンパを含む）",
+      "printedPage": 2,
+      "pdfPage": 8,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=8"
+    },
+    "selectionReason": {
+      "pastQuestions": [
+        "第32回 問25（生理学の関連設問）"
+      ],
+      "criterion": "解剖学 1-B-b① 支持組織／結合組織（血液とリンパを含む）"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-20",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "A02",
+    "subject": "解剖学",
+    "disease": "糖尿病",
+    "group": "diabetes",
+    "difficulty": "基礎",
+    "tags": [
+      "生理学",
+      "病理学概論",
+      "臨床医学各論"
+    ],
+    "prompt": "インスリンを分泌する膵島のβ細胞がある臓器はどれか。",
+    "options": [
+      "肝臓",
+      "甲状腺",
+      "膵臓",
+      "副腎"
+    ],
+    "answer": 2,
+    "decisive": "インスリンを分泌するβ細胞は、膵臓の膵島にあります。",
+    "mechanism": {
+      "anatomy": "膵臓（すいぞう）は、上腹部の胃の後ろにあります。膵臓の中には膵島（すいとう：ホルモンを分泌する細胞の集まり）があり、そのβ細胞（ベータさいぼう）がインスリンを分泌します。",
+      "physiology": "インスリンは、筋肉などの細胞が血液中のブドウ糖を取り込むのを助けます。これにより、血糖値が下がります。",
+      "pathology": "糖尿病では、インスリンの分泌が減ったり、インスリンが効きにくくなったりします。その結果、糖を十分に利用できず、血糖値が高くなります。",
+      "clinical": "著しい高血糖によって尿中の糖が増えると、水分も多く尿に出る「浸透圧利尿（しんとうあつりにょう）」が起こり、多尿や口渇につながります。ただし、血糖値が高くても症状が現れない場合があります。"
+    },
+    "flow": "インスリンが糖の取り込みを助ける ／ インスリンの作用が不足する → 血糖値が上がる → 尿中の糖と水分が増える → 多尿・口渇",
+    "optionExplanations": [
+      "肝臓（かんぞう）は、糖を蓄えたり、血液中に糖を供給したりする臓器です。インスリンを分泌するβ細胞は膵臓にあります。",
+      "甲状腺（こうじょうせん）は、首にあるホルモン分泌器官です。インスリンを分泌する膵島はありません。",
+      "インスリンを分泌するβ細胞は、膵臓の膵島にあります。",
+      "副腎（ふくじん）は、腎臓の上にあるホルモン分泌器官です。膵島のβ細胞がある臓器ではありません。"
+    ],
+    "sources": [
+      {
+        "title": "膵臓の病気と治療について",
+        "publisher": "国立がん研究センター東病院",
+        "section": "冒頭：膵臓の位置と内分泌・外分泌",
+        "url": "https://www.ncc.go.jp/jp/ncce/clinic/hepatobiliary_and_pancreatic_surgery/050/3/20171102164745.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病治療ガイド2018–2019「1 糖尿病 疾患の考え方」",
+        "publisher": "日本糖尿病学会",
+        "section": "A 糖尿病とは・注1：膵ランゲルハンス島β細胞とインスリン作用",
+        "url": "https://www.jds.or.jp/uploads/fckeditor/files/uid000025_67756964655F323031382D323031395F30312E706466.pdf",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病とは",
+        "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+        "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "夜間頻尿診療ガイドライン［第2版］",
+        "publisher": "日本排尿機能学会・日本泌尿器科学会",
+        "section": "4 病因と発症機序／1 多尿、夜間多尿／2）多尿の原因／b 浸透圧利尿：本文pp.84–85（PDF pp.103–104）",
+        "url": "https://www.urol.or.jp/lib/files/other/guideline/37_nocturia_v2-2.pdf#page=103",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "血液の基礎知識",
+        "publisher": "日本赤十字社",
+        "section": "「赤血球」「血小板」「血漿」「白血球」",
+        "url": "https://www.jrc.or.jp/mr/relate/knowledge/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "解剖学 6-J-b② 膵臓／組織構造",
+      "printedPage": 7,
+      "pdfPage": 13,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=13"
+    },
+    "selectionReason": {
+      "pastQuestions": [
+        "第34回 問19"
+      ],
+      "criterion": "解剖学 6-J-b② 膵臓／組織構造"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-20",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "A03",
+    "subject": "解剖学",
+    "disease": "気管支喘息",
+    "group": "asthma",
+    "difficulty": "基礎",
+    "tags": [
+      "生理学",
+      "病理学概論",
+      "臨床医学各論"
+    ],
+    "prompt": "喘息発作で収縮し、気管支の内腔を狭くする筋組織はどれか。",
+    "options": [
+      "骨格筋",
+      "心筋",
+      "平滑筋",
+      "横隔膜"
+    ],
+    "answer": 2,
+    "decisive": "気管支の壁にある平滑筋が収縮すると、空気の通り道が狭くなります。",
+    "mechanism": {
+      "anatomy": "気管支（きかんし）は、気管から枝分かれし、肺の中へ空気を運ぶ管です。内側は粘膜で覆われ、壁には平滑筋（へいかつきん：内臓などの壁にある筋肉）があります。",
+      "physiology": "空気は、気管支の内腔（ないくう：管の内側の空間）を通って出入りします。内腔が狭くなると空気の流れに対する抵抗が増し、空気が通りにくくなります。",
+      "pathology": "気管支喘息（きかんしぜんそく）では、気道に慢性的な炎症があります。発作時には、平滑筋の収縮、粘膜の腫れ、痰（たん）の増加によって気道がさらに狭くなります。",
+      "clinical": "狭い気道から空気を吐き出しにくくなるため、呼気（こき：吐く息）が長くなったり、喘鳴（ぜんめい：ヒューヒューという呼吸音）が聞こえたりします。喘鳴が聞こえない発作もあるため、音だけで判断することはできません。"
+    },
+    "flow": "気道を空気が通る ／ 炎症・平滑筋の収縮・粘膜の腫れ → 気道が狭くなる → 空気を吐き出しにくくなる → 呼気の延長・喘鳴",
+    "optionExplanations": [
+      "骨格筋（こっかくきん）は、主に骨格を動かす筋肉です。気管支の壁で内腔を狭くする筋肉は平滑筋です。",
+      "心筋（しんきん）は、心臓の壁を作る筋肉です。気管支の壁にある筋肉とは異なります。",
+      "気管支の壁にある平滑筋が収縮すると、空気の通り道が狭くなります。",
+      "横隔膜（おうかくまく）は、胸部と腹部を隔て、呼吸運動を行う筋肉です。気管支の壁を取り囲む筋肉ではありません。"
+    ],
+    "sources": [
+      {
+        "title": "Q1-1 ぜん息の病気の仕組みはどのようになっていますか？",
+        "publisher": "環境再生保全機構",
+        "section": "A1-1：気管支の平滑筋、粘膜、内腔と発作",
+        "url": "https://www.erca.go.jp/yobou/zensoku/basic/child/09_01_01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "1. 気管支ぜん息とは？",
+        "publisher": "環境再生保全機構",
+        "section": "本文p.4「気管支ぜん息の病態」：一時的な狭窄、呼気のぜん鳴、リモデリング",
+        "url": "https://www.erca.go.jp/yobou/pamphlet/form/03/pdf/bp025.pdf",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "B-01 慢性閉塞性肺疾患（COPD）",
+        "publisher": "日本呼吸器学会",
+        "section": "「発病のメカニズム」「症状」「診断」",
+        "url": "https://www.jrs.or.jp/citizen/disease/b/b-01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "血液の基礎知識",
+        "publisher": "日本赤十字社",
+        "section": "「赤血球」「血小板」「血漿」「白血球」",
+        "url": "https://www.jrc.or.jp/mr/relate/knowledge/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病とは",
+        "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+        "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "解剖学 5-C-a 気管と気管支の構造",
+      "printedPage": 6,
+      "pdfPage": 12,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=12"
+    },
+    "selectionReason": {
+      "pastQuestions": [
+        "第34回 問52（臨床医学各論の関連設問）"
+      ],
+      "criterion": "解剖学 5-C-a 気管と気管支の構造"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-20",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "A04",
+    "subject": "解剖学",
+    "disease": "心不全",
+    "group": "heart",
+    "difficulty": "基礎",
+    "tags": [
+      "生理学",
+      "病理学概論",
+      "臨床医学各論"
+    ],
+    "prompt": "大動脈へ血液を直接送り出す心臓の部屋はどれか。",
+    "options": [
+      "右心房",
+      "左心房",
+      "右心室",
+      "左心室"
+    ],
+    "answer": 3,
+    "decisive": "大動脈へ血液を直接送り出すのは、左心室です。",
+    "mechanism": {
+      "anatomy": "心臓は胸のほぼ中央、やや左寄りにあり、左右の心房と心室の4つの部屋に分かれています。左心室（さしんしつ）は、左心房（さしんぼう）から受け取った血液を大動脈へ送り出します。",
+      "physiology": "肺で酸素を受け取った血液は、肺静脈から左心房に戻り、左心室を経て大動脈へ流れます。この経路を通って、酸素が全身に届けられます。",
+      "pathology": "左心室の働きが低下すると、その手前にある左心房や肺の血管に血液が滞ることがあります。この肺うっ血（はいうっけつ）によって血管内の圧が上がると、水分が血管の外へ出やすくなります。",
+      "clinical": "肺に水分がたまると呼吸がしにくくなり、息切れが起こります。横になると息苦しさが増し、上体を起こすと楽になる「起坐呼吸（きざこきゅう）」がみられることもあります。"
+    },
+    "flow": "肺静脈 → 左心房 → 左心室 → 大動脈 ／ 左心室の働きが低下する → 肺に血液が滞る → 水分が血管の外へ出る → 息切れ",
+    "optionExplanations": [
+      "右心房（うしんぼう）は、大静脈を通って全身から戻る血液を受け取ります。大動脈へ血液を送り出す部屋ではありません。",
+      "左心房（さしんぼう）は、肺静脈を通って肺から戻る血液を受け取ります。血液はここから左心室へ流れ、その後に大動脈へ送られます。",
+      "右心室（うしんしつ）は、肺動脈へ血液を送り出します。全身へ向かう大動脈につながるのは左心室です。",
+      "大動脈へ血液を直接送り出すのは、左心室です。"
+    ],
+    "sources": [
+      {
+        "title": "肺高血圧症",
+        "publisher": "国立循環器病研究センター",
+        "section": "1 心臓・肺の構造と働きについて／[1] 心臓の構造と働き（図1）",
+        "url": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/pph-index/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "人工弁",
+        "publisher": "日本人工臓器学会",
+        "section": "冒頭：右心系・左心系の血流、4つの弁",
+        "url": "https://www.jsao.org/public/what/what12/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "心不全とはなにか",
+        "publisher": "日本心臓財団",
+        "section": "本文・図3、図4：左心室の上流の肺うっ血、起座呼吸",
+        "url": "https://www.jhf.or.jp/check/heart_failure/02/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "血液の基礎知識",
+        "publisher": "日本赤十字社",
+        "section": "「赤血球」「血小板」「血漿」「白血球」",
+        "url": "https://www.jrc.or.jp/mr/relate/knowledge/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病とは",
+        "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+        "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "解剖学 4-B-d 心房と心室／4-C-b① 上行大動脈とその枝",
+      "printedPage": 5,
+      "pdfPage": 11,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=11"
+    },
+    "selectionReason": {
+      "pastQuestions": [
+        "第32回 問18",
+        "第33回 問20"
+      ],
+      "criterion": "解剖学 4-B-d 心房と心室／4-C-b① 上行大動脈とその枝"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-20",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "P01",
+    "subject": "生理学",
+    "disease": "鉄欠乏性貧血",
+    "group": "anemia",
+    "difficulty": "基礎",
+    "tags": [
+      "解剖学",
+      "病理学概論",
+      "臨床医学各論"
+    ],
+    "prompt": "正常時、血液が酸素の大部分を運ぶ仕組みはどれか。",
+    "options": [
+      "Hbに結び付けて運ぶ",
+      "抗体に結び付けて運ぶ",
+      "血小板に蓄えて運ぶ",
+      "血漿の水に溶かして運ぶ"
+    ],
+    "answer": 0,
+    "decisive": "血液中の酸素の大部分は、赤血球のHbと結合して運ばれます。",
+    "mechanism": {
+      "anatomy": "血管内を流れる赤血球（せっけっきゅう）には、ヘモグロビン（Hb）というタンパク質が含まれています。Hbは酸素と結合し、全身に酸素を運ぶ役割を担います。",
+      "physiology": "赤血球は肺で酸素を受け取り、全身の組織に届けます。酸素と結合するHbを作るには、鉄が必要です。",
+      "pathology": "鉄欠乏性貧血（てつけつぼうせいひんけつ）では、鉄が不足してHbを十分に作れなくなります。そのため、血液が運べる酸素の量が減ります。",
+      "clinical": "全身に届く酸素が不足すると、身体を動かすために必要なエネルギーを作りにくくなります。その結果、疲れやすさや息切れが現れることがあります。"
+    },
+    "flow": "鉄を使ってHbを作る → 酸素を全身に運ぶ ／ 鉄が不足する → Hbが減る → 運べる酸素が減る → 疲れやすさ・息切れ",
+    "optionExplanations": [
+      "血液中の酸素の大部分は、赤血球のHbと結合して運ばれます。",
+      "抗体（こうたい）は、病原体などを認識して身体を守るタンパク質です。酸素を運ぶHbとは働きが異なります。",
+      "血小板の主な働きは止血です。酸素を蓄えて運ぶ働きはありません。",
+      "血漿（けっしょう：血液の液体成分）に溶けて運ばれる酸素もありますが、その量は少なく、大部分はHbと結合しています。"
+    ],
+    "sources": [
+      {
+        "title": "血液の基礎知識",
+        "publisher": "日本赤十字社",
+        "section": "「赤血球」「血小板」「血漿」「白血球」",
+        "url": "https://www.jrc.or.jp/mr/relate/knowledge/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "貧血の原因は？",
+        "publisher": "国立長寿医療研究センター",
+        "section": "本文冒頭・1）鉄欠乏性貧血",
+        "url": "https://www.ncgg.go.jp/hospital/navi/11.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "鉄欠乏性貧血、その他の造血因子不足による貧血",
+        "publisher": "慶應義塾大学病院 KOMPAS",
+        "section": "「原因と症状」「診断」「その他の貧血因子不足による貧血」",
+        "url": "https://kompas.hosp.keio.ac.jp/disease/000022/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "5．鉄欠乏性貧血の治療指針",
+        "publisher": "日本内科学会雑誌 99巻6号（2010）",
+        "section": "抄録：小球性貧血・フェリチン低値の診断的意義（pp.1220–1225掲載）",
+        "url": "https://www.jstage.jst.go.jp/article/naika/99/6/99_1220/_article/-char/ja/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病とは",
+        "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+        "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "生理学 2-A-a 赤血球／4-B-b ガス交換とガスの運搬",
+      "printedPage": 11,
+      "pdfPage": 17,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=17"
+    },
+    "selectionReason": {
+      "pastQuestions": [
+        "第32回 問25",
+        "第33回 問26"
+      ],
+      "criterion": "生理学 2-A-a 赤血球／4-B-b ガス交換とガスの運搬"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-20",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "P02",
+    "subject": "生理学",
+    "disease": "糖尿病",
+    "group": "diabetes",
+    "difficulty": "基礎",
+    "tags": [
+      "解剖学",
+      "病理学概論",
+      "臨床医学各論"
+    ],
+    "prompt": "インスリンの正常な働きはどれか。",
+    "options": [
+      "筋細胞の糖取込みを抑える",
+      "筋細胞の糖取込みを促す",
+      "赤血球の酸素結合を担う",
+      "血小板の凝集を担う"
+    ],
+    "answer": 1,
+    "decisive": "インスリンは筋肉などの細胞への糖の取り込みを促し、血糖値を下げます。",
+    "mechanism": {
+      "anatomy": "膵臓（すいぞう）は、上腹部の胃の後ろにあります。膵臓の中には膵島（すいとう：ホルモンを分泌する細胞の集まり）があり、そのβ細胞（ベータさいぼう）がインスリンを分泌します。",
+      "physiology": "インスリンは、筋肉などの細胞が血液中のブドウ糖を取り込むのを助けます。これにより、血糖値が下がります。",
+      "pathology": "糖尿病では、インスリンの分泌が減ったり、インスリンが効きにくくなったりします。その結果、糖を十分に利用できず、血糖値が高くなります。",
+      "clinical": "著しい高血糖によって尿中の糖が増えると、水分も多く尿に出る「浸透圧利尿（しんとうあつりにょう）」が起こり、多尿や口渇につながります。ただし、血糖値が高くても症状が現れない場合があります。"
+    },
+    "flow": "インスリンが糖の取り込みを助ける ／ インスリンの作用が不足する → 血糖値が上がる → 尿中の糖と水分が増える → 多尿・口渇",
+    "optionExplanations": [
+      "インスリンは糖の取り込みを促すホルモンです。取り込みを抑えるという説明は、正常な働きとは逆です。",
+      "インスリンは筋肉などの細胞への糖の取り込みを促し、血糖値を下げます。",
+      "赤血球の中で酸素と結合するのはHbです。インスリンは糖の利用を助けるホルモンです。",
+      "血小板が集まる凝集（ぎょうしゅう）は、出血を止めるための反応です。インスリンによる血糖調節とは異なります。"
+    ],
+    "sources": [
+      {
+        "title": "膵臓の病気と治療について",
+        "publisher": "国立がん研究センター東病院",
+        "section": "冒頭：膵臓の位置と内分泌・外分泌",
+        "url": "https://www.ncc.go.jp/jp/ncce/clinic/hepatobiliary_and_pancreatic_surgery/050/3/20171102164745.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病治療ガイド2018–2019「1 糖尿病 疾患の考え方」",
+        "publisher": "日本糖尿病学会",
+        "section": "A 糖尿病とは・注1：膵ランゲルハンス島β細胞とインスリン作用",
+        "url": "https://www.jds.or.jp/uploads/fckeditor/files/uid000025_67756964655F323031382D323031395F30312E706466.pdf",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病とは",
+        "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+        "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "夜間頻尿診療ガイドライン［第2版］",
+        "publisher": "日本排尿機能学会・日本泌尿器科学会",
+        "section": "4 病因と発症機序／1 多尿、夜間多尿／2）多尿の原因／b 浸透圧利尿：本文pp.84–85（PDF pp.103–104）",
+        "url": "https://www.urol.or.jp/lib/files/other/guideline/37_nocturia_v2-2.pdf#page=103",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "血液の基礎知識",
+        "publisher": "日本赤十字社",
+        "section": "「赤血球」「血小板」「血漿」「白血球」",
+        "url": "https://www.jrc.or.jp/mr/relate/knowledge/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "生理学 9-B-e 膵臓のホルモン",
+      "printedPage": 13,
+      "pdfPage": 19,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=19"
+    },
+    "selectionReason": {
+      "pastQuestions": [
+        "第33回 問29"
+      ],
+      "criterion": "生理学 9-B-e 膵臓のホルモン"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-20",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "P03",
+    "subject": "生理学",
+    "disease": "気管支喘息",
+    "group": "asthma",
+    "difficulty": "基礎",
+    "tags": [
+      "解剖学",
+      "病理学概論",
+      "臨床医学各論"
+    ],
+    "prompt": "気管支の内腔が狭くなったとき、空気の流れに対する抵抗はどうなるか。",
+    "options": [
+      "小さくなる",
+      "なくなる",
+      "変わらない",
+      "大きくなる"
+    ],
+    "answer": 3,
+    "decisive": "気管支の内腔が狭くなると、空気が通りにくくなり、流れに対する抵抗は大きくなります。",
+    "mechanism": {
+      "anatomy": "気管支（きかんし）は、気管から枝分かれし、肺の中へ空気を運ぶ管です。内側は粘膜で覆われ、壁には平滑筋（へいかつきん：内臓などの壁にある筋肉）があります。",
+      "physiology": "空気は、気管支の内腔（ないくう：管の内側の空間）を通って出入りします。内腔が狭くなると空気の流れに対する抵抗が増し、空気が通りにくくなります。",
+      "pathology": "気管支喘息（きかんしぜんそく）では、気道に慢性的な炎症があります。発作時には、平滑筋の収縮、粘膜の腫れ、痰（たん）の増加によって気道がさらに狭くなります。",
+      "clinical": "狭い気道から空気を吐き出しにくくなるため、呼気（こき：吐く息）が長くなったり、喘鳴（ぜんめい：ヒューヒューという呼吸音）が聞こえたりします。喘鳴が聞こえない発作もあるため、音だけで判断することはできません。"
+    },
+    "flow": "気道を空気が通る ／ 炎症・平滑筋の収縮・粘膜の腫れ → 気道が狭くなる → 空気を吐き出しにくくなる → 呼気の延長・喘鳴",
+    "optionExplanations": [
+      "他の条件が同じなら、抵抗が小さくなるのは内腔が広がった場合です。今回は内腔が狭くなっています。",
+      "内腔が狭くなると空気は通りにくくなるため、抵抗がなくなるわけではありません。",
+      "空気の流れに対する抵抗は、内腔の広さによって変わります。今回は内腔が狭くなるため、抵抗は増します。",
+      "気管支の内腔が狭くなると、空気が通りにくくなり、流れに対する抵抗は大きくなります。"
+    ],
+    "sources": [
+      {
+        "title": "Q1-1 ぜん息の病気の仕組みはどのようになっていますか？",
+        "publisher": "環境再生保全機構",
+        "section": "A1-1：気管支の平滑筋、粘膜、内腔と発作",
+        "url": "https://www.erca.go.jp/yobou/zensoku/basic/child/09_01_01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "1. 気管支ぜん息とは？",
+        "publisher": "環境再生保全機構",
+        "section": "本文p.4「気管支ぜん息の病態」：一時的な狭窄、呼気のぜん鳴、リモデリング",
+        "url": "https://www.erca.go.jp/yobou/pamphlet/form/03/pdf/bp025.pdf",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "B-01 慢性閉塞性肺疾患（COPD）",
+        "publisher": "日本呼吸器学会",
+        "section": "「発病のメカニズム」「症状」「診断」",
+        "url": "https://www.jrs.or.jp/citizen/disease/b/b-01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "血液の基礎知識",
+        "publisher": "日本赤十字社",
+        "section": "「赤血球」「血小板」「血漿」「白血球」",
+        "url": "https://www.jrc.or.jp/mr/relate/knowledge/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病とは",
+        "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+        "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "生理学 4-A-b 気道、肺胞、胸郭の構造と働き",
+      "printedPage": 12,
+      "pdfPage": 18,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=18"
+    },
+    "selectionReason": {
+      "pastQuestions": [
+        "第34回 問52（関連設問）"
+      ],
+      "criterion": "生理学 4-A-b 気道、肺胞、胸郭の構造と働き"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-20",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "P04",
+    "subject": "生理学",
+    "disease": "心不全",
+    "group": "heart",
+    "difficulty": "基礎",
+    "tags": [
+      "解剖学",
+      "病理学概論",
+      "臨床医学各論"
+    ],
+    "prompt": "正常な肺循環で、肺から戻った血液が最初に入る心臓の部屋はどれか。",
+    "options": [
+      "右心房",
+      "右心室",
+      "左心房",
+      "左心室"
+    ],
+    "answer": 2,
+    "decisive": "肺から戻る血液は肺静脈を通り、最初に左心房へ入ります。",
+    "mechanism": {
+      "anatomy": "心臓は胸のほぼ中央、やや左寄りにあり、左右の心房と心室の4つの部屋に分かれています。左心室（さしんしつ）は、左心房（さしんぼう）から受け取った血液を大動脈へ送り出します。",
+      "physiology": "肺で酸素を受け取った血液は、肺静脈から左心房に戻り、左心室を経て大動脈へ流れます。この経路を通って、酸素が全身に届けられます。",
+      "pathology": "左心室の働きが低下すると、その手前にある左心房や肺の血管に血液が滞ることがあります。この肺うっ血（はいうっけつ）によって血管内の圧が上がると、水分が血管の外へ出やすくなります。",
+      "clinical": "肺に水分がたまると呼吸がしにくくなり、息切れが起こります。横になると息苦しさが増し、上体を起こすと楽になる「起坐呼吸（きざこきゅう）」がみられることもあります。"
+    },
+    "flow": "肺静脈 → 左心房 → 左心室 → 大動脈 ／ 左心室の働きが低下する → 肺に血液が滞る → 水分が血管の外へ出る → 息切れ",
+    "optionExplanations": [
+      "右心房に戻るのは、全身から大静脈を通ってきた血液です。肺から戻る血液は左心房に入ります。",
+      "右心室は、血液を肺へ送り出す部屋です。肺から戻る血液を最初に受け取る部屋ではありません。",
+      "肺から戻る血液は肺静脈を通り、最初に左心房へ入ります。",
+      "肺から戻った血液は、左心房に入ってから左心室へ流れます。そのため、「最初に入る部屋」は左心室ではありません。"
+    ],
+    "sources": [
+      {
+        "title": "肺高血圧症",
+        "publisher": "国立循環器病研究センター",
+        "section": "1 心臓・肺の構造と働きについて／[1] 心臓の構造と働き（図1）",
+        "url": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/pph-index/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "人工弁",
+        "publisher": "日本人工臓器学会",
+        "section": "冒頭：右心系・左心系の血流、4つの弁",
+        "url": "https://www.jsao.org/public/what/what12/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "心不全とはなにか",
+        "publisher": "日本心臓財団",
+        "section": "本文・図3、図4：左心室の上流の肺うっ血、起座呼吸",
+        "url": "https://www.jhf.or.jp/check/heart_failure/02/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "血液の基礎知識",
+        "publisher": "日本赤十字社",
+        "section": "「赤血球」「血小板」「血漿」「白血球」",
+        "url": "https://www.jrc.or.jp/mr/relate/knowledge/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病とは",
+        "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+        "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "生理学 3-B-a 体循環と肺循環",
+      "printedPage": 11,
+      "pdfPage": 17,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=17"
+    },
+    "selectionReason": {
+      "pastQuestions": [
+        "第33回 問25"
+      ],
+      "criterion": "生理学 3-B-a 体循環と肺循環"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-20",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "D01",
+    "subject": "病理学概論",
+    "disease": "鉄欠乏性貧血",
+    "group": "anemia",
+    "difficulty": "基礎",
+    "tags": [
+      "解剖学",
+      "生理学",
+      "臨床医学各論"
+    ],
+    "prompt": "鉄欠乏性貧血で、鉄の不足によって直接作りにくくなるものはどれか。",
+    "options": [
+      "抗体",
+      "血小板",
+      "インスリン",
+      "ヘモグロビン"
+    ],
+    "answer": 3,
+    "decisive": "鉄はHbの材料なので、鉄が不足するとHbを十分に作れなくなります。",
+    "mechanism": {
+      "anatomy": "血管内を流れる赤血球（せっけっきゅう）には、ヘモグロビン（Hb）というタンパク質が含まれています。Hbは酸素と結合し、全身に酸素を運ぶ役割を担います。",
+      "physiology": "赤血球は肺で酸素を受け取り、全身の組織に届けます。酸素と結合するHbを作るには、鉄が必要です。",
+      "pathology": "鉄欠乏性貧血（てつけつぼうせいひんけつ）では、鉄が不足してHbを十分に作れなくなります。そのため、血液が運べる酸素の量が減ります。",
+      "clinical": "全身に届く酸素が不足すると、身体を動かすために必要なエネルギーを作りにくくなります。その結果、疲れやすさや息切れが現れることがあります。"
+    },
+    "flow": "鉄を使ってHbを作る → 酸素を全身に運ぶ ／ 鉄が不足する → Hbが減る → 運べる酸素が減る → 疲れやすさ・息切れ",
+    "optionExplanations": [
+      "抗体は免疫に関わるタンパク質です。鉄欠乏性貧血で問題になる、鉄を材料とする酸素運搬物質はHbです。",
+      "血小板は止血に関わる血液成分です。鉄欠乏性貧血の主な変化はHbの合成不足であり、血小板が減るとは限りません。",
+      "インスリンは血糖値を調節するホルモンです。鉄の不足によってHbを作れなくなる変化とは別です。",
+      "鉄はHbの材料なので、鉄が不足するとHbを十分に作れなくなります。"
+    ],
+    "sources": [
+      {
+        "title": "血液の基礎知識",
+        "publisher": "日本赤十字社",
+        "section": "「赤血球」「血小板」「血漿」「白血球」",
+        "url": "https://www.jrc.or.jp/mr/relate/knowledge/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "貧血の原因は？",
+        "publisher": "国立長寿医療研究センター",
+        "section": "本文冒頭・1）鉄欠乏性貧血",
+        "url": "https://www.ncgg.go.jp/hospital/navi/11.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "鉄欠乏性貧血、その他の造血因子不足による貧血",
+        "publisher": "慶應義塾大学病院 KOMPAS",
+        "section": "「原因と症状」「診断」「その他の貧血因子不足による貧血」",
+        "url": "https://kompas.hosp.keio.ac.jp/disease/000022/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "5．鉄欠乏性貧血の治療指針",
+        "publisher": "日本内科学会雑誌 99巻6号（2010）",
+        "section": "抄録：小球性貧血・フェリチン低値の診断的意義（pp.1220–1225掲載）",
+        "url": "https://www.jstage.jst.go.jp/article/naika/99/6/99_1220/_article/-char/ja/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病とは",
+        "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+        "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "病理学概論 2-C-a 栄養障害／ミネラルの不足",
+      "printedPage": 16,
+      "pdfPage": 22,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=22"
+    },
+    "selectionReason": {
+      "pastQuestions": [
+        "第31回 問61（関連設問）"
+      ],
+      "criterion": "病理学概論 2-C-a 栄養障害／ミネラルの不足"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-20",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "D02",
+    "subject": "病理学概論",
+    "disease": "糖尿病",
+    "group": "diabetes",
+    "difficulty": "基礎",
+    "tags": [
+      "解剖学",
+      "生理学",
+      "臨床医学各論"
+    ],
+    "prompt": "2型糖尿病の「インスリン抵抗性」が表す状態はどれか。",
+    "options": [
+      "インスリンが効きにくい",
+      "インスリンの作用が強い",
+      "尿中にHbが漏れ出る",
+      "気管支の抵抗が増える"
+    ],
+    "answer": 0,
+    "decisive": "インスリン抵抗性とは、インスリンが分泌されていても、細胞がその作用に反応しにくい状態です。",
+    "mechanism": {
+      "anatomy": "膵臓（すいぞう）は、上腹部の胃の後ろにあります。膵臓の中には膵島（すいとう：ホルモンを分泌する細胞の集まり）があり、そのβ細胞（ベータさいぼう）がインスリンを分泌します。",
+      "physiology": "インスリンは、筋肉などの細胞が血液中のブドウ糖を取り込むのを助けます。これにより、血糖値が下がります。",
+      "pathology": "糖尿病では、インスリンの分泌が減ったり、インスリンが効きにくくなったりします。その結果、糖を十分に利用できず、血糖値が高くなります。",
+      "clinical": "著しい高血糖によって尿中の糖が増えると、水分も多く尿に出る「浸透圧利尿（しんとうあつりにょう）」が起こり、多尿や口渇につながります。ただし、血糖値が高くても症状が現れない場合があります。"
+    },
+    "flow": "インスリンが糖の取り込みを助ける ／ インスリンの作用が不足する → 血糖値が上がる → 尿中の糖と水分が増える → 多尿・口渇",
+    "optionExplanations": [
+      "インスリン抵抗性とは、インスリンが分泌されていても、細胞がその作用に反応しにくい状態です。",
+      "インスリン抵抗性では、インスリンの作用が弱くなっています。作用が強くなる状態ではありません。",
+      "尿にHbが出ることを血色素尿（けっしきそにょう）といいます。インスリンが効きにくくなる状態とは異なります。",
+      "気管支の抵抗は、空気の通りやすさを表します。インスリン抵抗性の「抵抗」は、細胞がインスリンに反応しにくいことを意味します。"
+    ],
+    "sources": [
+      {
+        "title": "膵臓の病気と治療について",
+        "publisher": "国立がん研究センター東病院",
+        "section": "冒頭：膵臓の位置と内分泌・外分泌",
+        "url": "https://www.ncc.go.jp/jp/ncce/clinic/hepatobiliary_and_pancreatic_surgery/050/3/20171102164745.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病治療ガイド2018–2019「1 糖尿病 疾患の考え方」",
+        "publisher": "日本糖尿病学会",
+        "section": "A 糖尿病とは・注1：膵ランゲルハンス島β細胞とインスリン作用",
+        "url": "https://www.jds.or.jp/uploads/fckeditor/files/uid000025_67756964655F323031382D323031395F30312E706466.pdf",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病とは",
+        "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+        "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "夜間頻尿診療ガイドライン［第2版］",
+        "publisher": "日本排尿機能学会・日本泌尿器科学会",
+        "section": "4 病因と発症機序／1 多尿、夜間多尿／2）多尿の原因／b 浸透圧利尿：本文pp.84–85（PDF pp.103–104）",
+        "url": "https://www.urol.or.jp/lib/files/other/guideline/37_nocturia_v2-2.pdf#page=103",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "血液の基礎知識",
+        "publisher": "日本赤十字社",
+        "section": "「赤血球」「血小板」「血漿」「白血球」",
+        "url": "https://www.jrc.or.jp/mr/relate/knowledge/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "病理学概論 2-E-a 糖代謝異常（糖尿病、糖原病）",
+      "printedPage": 16,
+      "pdfPage": 22,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=22"
+    },
+    "selectionReason": {
+      "pastQuestions": [
+        "第33回 問29（関連設問）"
+      ],
+      "criterion": "病理学概論 2-E-a 糖代謝異常（糖尿病、糖原病）"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-20",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "D03",
+    "subject": "病理学概論",
+    "disease": "気管支喘息",
+    "group": "asthma",
+    "difficulty": "基礎",
+    "tags": [
+      "解剖学",
+      "生理学",
+      "臨床医学各論"
+    ],
+    "prompt": "気管支喘息の発作で、空気を通りにくくする変化はどれか。",
+    "options": [
+      "肺胞壁だけが広く破壊される",
+      "気管支が縮み粘膜がむくむ",
+      "Hbだけが作られにくくなる",
+      "肺静脈だけが血栓で詰まる"
+    ],
+    "answer": 1,
+    "decisive": "喘息の発作では、気管支の平滑筋が収縮し、粘膜も腫れるため、空気の通り道が狭くなります。",
+    "mechanism": {
+      "anatomy": "気管支（きかんし）は、気管から枝分かれし、肺の中へ空気を運ぶ管です。内側は粘膜で覆われ、壁には平滑筋（へいかつきん：内臓などの壁にある筋肉）があります。",
+      "physiology": "空気は、気管支の内腔（ないくう：管の内側の空間）を通って出入りします。内腔が狭くなると空気の流れに対する抵抗が増し、空気が通りにくくなります。",
+      "pathology": "気管支喘息（きかんしぜんそく）では、気道に慢性的な炎症があります。発作時には、平滑筋の収縮、粘膜の腫れ、痰（たん）の増加によって気道がさらに狭くなります。",
+      "clinical": "狭い気道から空気を吐き出しにくくなるため、呼気（こき：吐く息）が長くなったり、喘鳴（ぜんめい：ヒューヒューという呼吸音）が聞こえたりします。喘鳴が聞こえない発作もあるため、音だけで判断することはできません。"
+    },
+    "flow": "気道を空気が通る ／ 炎症・平滑筋の収縮・粘膜の腫れ → 気道が狭くなる → 空気を吐き出しにくくなる → 呼気の延長・喘鳴",
+    "optionExplanations": [
+      "肺胞壁が破壊されるのは、肺気腫でみられる変化です。喘息発作では、主に気道が狭くなることが問題になります。",
+      "喘息の発作では、気管支の平滑筋が収縮し、粘膜も腫れるため、空気の通り道が狭くなります。",
+      "Hbを作れなくなると、血液が運べる酸素の量が減ります。ただし、気管支の内腔が直接狭くなるわけではありません。",
+      "肺静脈が血栓で詰まるのは、血液の流れの異常です。喘息発作で空気が通りにくくなる原因は、気管支の収縮や粘膜の腫れなどです。"
+    ],
+    "sources": [
+      {
+        "title": "Q1-1 ぜん息の病気の仕組みはどのようになっていますか？",
+        "publisher": "環境再生保全機構",
+        "section": "A1-1：気管支の平滑筋、粘膜、内腔と発作",
+        "url": "https://www.erca.go.jp/yobou/zensoku/basic/child/09_01_01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "1. 気管支ぜん息とは？",
+        "publisher": "環境再生保全機構",
+        "section": "本文p.4「気管支ぜん息の病態」：一時的な狭窄、呼気のぜん鳴、リモデリング",
+        "url": "https://www.erca.go.jp/yobou/pamphlet/form/03/pdf/bp025.pdf",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "B-01 慢性閉塞性肺疾患（COPD）",
+        "publisher": "日本呼吸器学会",
+        "section": "「発病のメカニズム」「症状」「診断」",
+        "url": "https://www.jrs.or.jp/citizen/disease/b/b-01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "血液の基礎知識",
+        "publisher": "日本赤十字社",
+        "section": "「赤血球」「血小板」「血漿」「白血球」",
+        "url": "https://www.jrc.or.jp/mr/relate/knowledge/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病とは",
+        "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+        "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "病理学概論 5-A-b 炎症の原因因子／6-B-b Ⅰ型アレルギーと代表的疾患",
+      "printedPage": 19,
+      "pdfPage": 25,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=25"
+    },
+    "selectionReason": {
+      "pastQuestions": [
+        "第31回 問67",
+        "第33回 問55",
+        "第34回 問52"
+      ],
+      "criterion": "病理学概論 5-A-b 炎症の原因因子／6-B-b Ⅰ型アレルギーと代表的疾患"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-20",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "D04",
+    "subject": "病理学概論",
+    "disease": "心不全",
+    "group": "heart",
+    "difficulty": "基礎",
+    "tags": [
+      "解剖学",
+      "生理学",
+      "臨床医学各論"
+    ],
+    "prompt": "左心室の働きが低下したとき、上流の肺の血管で起こりやすい変化はどれか。",
+    "options": [
+      "肺血管の血液が滞り圧が上がる",
+      "骨髄で赤血球の産生が低下する",
+      "気管支の平滑筋が収縮する",
+      "全身の動脈に血栓ができる"
+    ],
+    "answer": 0,
+    "decisive": "左心室が血液を十分に送り出せなくなると、その手前にある肺の血管に血液が滞り、血管内の圧が上がることがあります。",
+    "mechanism": {
+      "anatomy": "心臓は胸のほぼ中央、やや左寄りにあり、左右の心房と心室の4つの部屋に分かれています。左心室（さしんしつ）は、左心房（さしんぼう）から受け取った血液を大動脈へ送り出します。",
+      "physiology": "肺で酸素を受け取った血液は、肺静脈から左心房に戻り、左心室を経て大動脈へ流れます。この経路を通って、酸素が全身に届けられます。",
+      "pathology": "左心室の働きが低下すると、その手前にある左心房や肺の血管に血液が滞ることがあります。この肺うっ血（はいうっけつ）によって血管内の圧が上がると、水分が血管の外へ出やすくなります。",
+      "clinical": "肺に水分がたまると呼吸がしにくくなり、息切れが起こります。横になると息苦しさが増し、上体を起こすと楽になる「起坐呼吸（きざこきゅう）」がみられることもあります。"
+    },
+    "flow": "肺静脈 → 左心房 → 左心室 → 大動脈 ／ 左心室の働きが低下する → 肺に血液が滞る → 水分が血管の外へ出る → 息切れ",
+    "optionExplanations": [
+      "左心室が血液を十分に送り出せなくなると、その手前にある肺の血管に血液が滞り、血管内の圧が上がることがあります。",
+      "骨髄（こつずい：骨の内部にある造血組織）で赤血球を作る働きが低下すると、貧血の原因になります。肺の血管に血液が滞る変化とは異なります。",
+      "気管支の平滑筋が収縮すると、空気の通り道が狭くなります。これは、肺の血管に血液が滞る変化とは別です。",
+      "動脈内に血栓ができると、その先への血流が妨げられます。左心室の働きが低下したときの肺うっ血は、血液が心臓の手前に滞ることで起こります。"
+    ],
+    "sources": [
+      {
+        "title": "肺高血圧症",
+        "publisher": "国立循環器病研究センター",
+        "section": "1 心臓・肺の構造と働きについて／[1] 心臓の構造と働き（図1）",
+        "url": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/pph-index/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "人工弁",
+        "publisher": "日本人工臓器学会",
+        "section": "冒頭：右心系・左心系の血流、4つの弁",
+        "url": "https://www.jsao.org/public/what/what12/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "心不全とはなにか",
+        "publisher": "日本心臓財団",
+        "section": "本文・図3、図4：左心室の上流の肺うっ血、起座呼吸",
+        "url": "https://www.jhf.or.jp/check/heart_failure/02/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "血液の基礎知識",
+        "publisher": "日本赤十字社",
+        "section": "「赤血球」「血小板」「血漿」「白血球」",
+        "url": "https://www.jrc.or.jp/mr/relate/knowledge/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病とは",
+        "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+        "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "病理学概論 4-C-c 全身性うっ血（心不全）／4-D-c 浮腫の発生機序",
+      "printedPage": 18,
+      "pdfPage": 24,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=24"
+    },
+    "selectionReason": {
+      "pastQuestions": [
+        "第30回 問35",
+        "第33回 問36",
+        "第34回 問35"
+      ],
+      "criterion": "病理学概論 4-C-c 全身性うっ血（心不全）／4-D-c 浮腫の発生機序"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-20",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "C01",
+    "subject": "臨床医学各論",
+    "disease": "鉄欠乏性貧血",
+    "group": "anemia",
+    "difficulty": "基礎",
+    "tags": [
+      "解剖学",
+      "生理学",
+      "病理学概論"
+    ],
+    "prompt": "鉄欠乏を確かめるとき、体内に蓄えられた鉄の量を反映する検査項目はどれか。",
+    "options": [
+      "HbA1c",
+      "血小板数",
+      "フェリチン",
+      "酸素飽和度"
+    ],
+    "answer": 2,
+    "decisive": "フェリチンは体内に蓄えられた鉄の量を反映し、低い値は鉄欠乏を疑う根拠になります。",
+    "mechanism": {
+      "anatomy": "血管内を流れる赤血球（せっけっきゅう）には、ヘモグロビン（Hb）というタンパク質が含まれています。Hbは酸素と結合し、全身に酸素を運ぶ役割を担います。",
+      "physiology": "赤血球は肺で酸素を受け取り、全身の組織に届けます。酸素と結合するHbを作るには、鉄が必要です。",
+      "pathology": "体内の鉄が不足すると、蓄えられた鉄も減ります。貯蔵鉄を反映するフェリチンが低い値を示すことは、鉄欠乏を疑う根拠になります。",
+      "clinical": "全身に届く酸素が不足すると、身体を動かすために必要なエネルギーを作りにくくなります。その結果、疲れやすさや息切れが現れることがあります。"
+    },
+    "flow": "鉄を使ってHbを作る → 酸素を全身に運ぶ ／ 鉄が不足する → Hbが減る → 運べる酸素が減る → 疲れやすさ・息切れ",
+    "optionExplanations": [
+      "HbA1c（ヘモグロビンエーワンシー）は、糖が結合したHbの割合です。過去の血糖の状態を知る指標であり、蓄えられた鉄の量を示すものではありません。",
+      "血小板数は、止血に関わる血小板の数を調べる検査です。体内の鉄の蓄えを示す検査ではありません。",
+      "フェリチンは体内に蓄えられた鉄の量を反映し、低い値は鉄欠乏を疑う根拠になります。",
+      "酸素飽和度（さんそほうわど）は、Hbが酸素と結合している割合を表します。体内に蓄えられた鉄の量とは異なる指標です。"
+    ],
+    "sources": [
+      {
+        "title": "血液の基礎知識",
+        "publisher": "日本赤十字社",
+        "section": "「赤血球」「血小板」「血漿」「白血球」",
+        "url": "https://www.jrc.or.jp/mr/relate/knowledge/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "貧血の原因は？",
+        "publisher": "国立長寿医療研究センター",
+        "section": "本文冒頭・1）鉄欠乏性貧血",
+        "url": "https://www.ncgg.go.jp/hospital/navi/11.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "鉄欠乏性貧血、その他の造血因子不足による貧血",
+        "publisher": "慶應義塾大学病院 KOMPAS",
+        "section": "「原因と症状」「診断」「その他の貧血因子不足による貧血」",
+        "url": "https://kompas.hosp.keio.ac.jp/disease/000022/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "5．鉄欠乏性貧血の治療指針",
+        "publisher": "日本内科学会雑誌 99巻6号（2010）",
+        "section": "抄録：小球性貧血・フェリチン低値の診断的意義（pp.1220–1225掲載）",
+        "url": "https://www.jstage.jst.go.jp/article/naika/99/6/99_1220/_article/-char/ja/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病とは",
+        "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+        "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "臨床医学各論 8-A-a 鉄欠乏性貧血",
+      "printedPage": 33,
+      "pdfPage": 39,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=39"
+    },
+    "selectionReason": {
+      "pastQuestions": [
+        "第31回 問61",
+        "第32回 問56",
+        "第33回 問66"
+      ],
+      "criterion": "臨床医学各論 8-A-a 鉄欠乏性貧血"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-20",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "C02",
+    "subject": "臨床医学各論",
+    "disease": "糖尿病",
+    "group": "diabetes",
+    "difficulty": "基礎",
+    "tags": [
+      "解剖学",
+      "生理学",
+      "病理学概論"
+    ],
+    "prompt": "著しい高血糖で尿中の糖が増えたとき、水分も尿へ多く出ることで生じやすい組合せはどれか。",
+    "options": [
+      "多尿と口渇",
+      "乏尿と口渇",
+      "多尿と喘鳴",
+      "乏尿と喘鳴"
+    ],
+    "answer": 0,
+    "decisive": "尿に糖とともに水分が多く出ると、尿量が増え、失われた水分を補うために喉が渇きます。",
+    "mechanism": {
+      "anatomy": "膵臓（すいぞう）は、上腹部の胃の後ろにあります。膵臓の中には膵島（すいとう：ホルモンを分泌する細胞の集まり）があり、そのβ細胞（ベータさいぼう）がインスリンを分泌します。",
+      "physiology": "インスリンは、筋肉などの細胞が血液中のブドウ糖を取り込むのを助けます。これにより、血糖値が下がります。",
+      "pathology": "糖尿病では、インスリンの分泌が減ったり、インスリンが効きにくくなったりします。その結果、糖を十分に利用できず、血糖値が高くなります。",
+      "clinical": "著しい高血糖によって尿中の糖が増えると、水分も多く尿に出る「浸透圧利尿（しんとうあつりにょう）」が起こり、多尿や口渇につながります。ただし、血糖値が高くても症状が現れない場合があります。"
+    },
+    "flow": "インスリンが糖の取り込みを助ける ／ インスリンの作用が不足する → 血糖値が上がる → 尿中の糖と水分が増える → 多尿・口渇",
+    "optionExplanations": [
+      "尿に糖とともに水分が多く出ると、尿量が増え、失われた水分を補うために喉が渇きます。",
+      "乏尿（ぼうにょう）は、尿量が少ない状態です。今回は水分が尿へ多く出ているため、多尿になります。",
+      "多尿は合っていますが、喘鳴は気道が狭いときなどに聞こえる呼吸音です。尿への水分喪失で起こる喉の渇きは、口渇といいます。",
+      "乏尿は尿量の減少、喘鳴は呼吸音の異常を表します。今回の尿糖による水分喪失で生じるのは、多尿と口渇です。"
+    ],
+    "sources": [
+      {
+        "title": "膵臓の病気と治療について",
+        "publisher": "国立がん研究センター東病院",
+        "section": "冒頭：膵臓の位置と内分泌・外分泌",
+        "url": "https://www.ncc.go.jp/jp/ncce/clinic/hepatobiliary_and_pancreatic_surgery/050/3/20171102164745.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病治療ガイド2018–2019「1 糖尿病 疾患の考え方」",
+        "publisher": "日本糖尿病学会",
+        "section": "A 糖尿病とは・注1：膵ランゲルハンス島β細胞とインスリン作用",
+        "url": "https://www.jds.or.jp/uploads/fckeditor/files/uid000025_67756964655F323031382D323031395F30312E706466.pdf",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病とは",
+        "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+        "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "夜間頻尿診療ガイドライン［第2版］",
+        "publisher": "日本排尿機能学会・日本泌尿器科学会",
+        "section": "4 病因と発症機序／1 多尿、夜間多尿／2）多尿の原因／b 浸透圧利尿：本文pp.84–85（PDF pp.103–104）",
+        "url": "https://www.urol.or.jp/lib/files/other/guideline/37_nocturia_v2-2.pdf#page=103",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "血液の基礎知識",
+        "publisher": "日本赤十字社",
+        "section": "「赤血球」「血小板」「血漿」「白血球」",
+        "url": "https://www.jrc.or.jp/mr/relate/knowledge/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "臨床医学各論 9-A-a 糖尿病",
+      "printedPage": 33,
+      "pdfPage": 39,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=39"
+    },
+    "selectionReason": {
+      "pastQuestions": [
+        "第34回 問60（合併症の関連設問）"
+      ],
+      "criterion": "臨床医学各論 9-A-a 糖尿病"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-20",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "C03",
+    "subject": "臨床医学各論",
+    "disease": "気管支喘息",
+    "group": "asthma",
+    "difficulty": "基礎",
+    "tags": [
+      "解剖学",
+      "生理学",
+      "病理学概論"
+    ],
+    "prompt": "喘息の発作時、狭い気管支から空気を吐き出しにくいことを表す所見はどれか。",
+    "options": [
+      "吐く息が長くなる",
+      "吐く息が短くなる",
+      "気道の抵抗が低くなる",
+      "気道の内腔が広くなる"
+    ],
+    "answer": 0,
+    "decisive": "気管支が狭くなると空気を吐き出すのに時間がかかるため、呼気が長くなります。",
+    "mechanism": {
+      "anatomy": "気管支（きかんし）は、気管から枝分かれし、肺の中へ空気を運ぶ管です。内側は粘膜で覆われ、壁には平滑筋（へいかつきん：内臓などの壁にある筋肉）があります。",
+      "physiology": "空気は、気管支の内腔（ないくう：管の内側の空間）を通って出入りします。内腔が狭くなると空気の流れに対する抵抗が増し、空気が通りにくくなります。",
+      "pathology": "気管支喘息（きかんしぜんそく）では、気道に慢性的な炎症があります。発作時には、平滑筋の収縮、粘膜の腫れ、痰（たん）の増加によって気道がさらに狭くなります。",
+      "clinical": "狭い気道から空気を吐き出しにくくなるため、呼気（こき：吐く息）が長くなったり、喘鳴（ぜんめい：ヒューヒューという呼吸音）が聞こえたりします。喘鳴が聞こえない発作もあるため、音だけで判断することはできません。"
+    },
+    "flow": "気道を空気が通る ／ 炎症・平滑筋の収縮・粘膜の腫れ → 気道が狭くなる → 空気を吐き出しにくくなる → 呼気の延長・喘鳴",
+    "optionExplanations": [
+      "気管支が狭くなると空気を吐き出すのに時間がかかるため、呼気が長くなります。",
+      "狭い気管支から空気を吐き出すには時間がかかります。そのため、呼気は短くなるのではなく、長くなります。",
+      "気道の抵抗が低いと、空気は通りやすくなります。今回は気道が狭くなり、抵抗が増しています。",
+      "気道の内腔が広がると、空気は通りやすくなります。喘息の発作では、平滑筋の収縮や粘膜の腫れによって内腔が狭くなります。"
+    ],
+    "sources": [
+      {
+        "title": "Q1-1 ぜん息の病気の仕組みはどのようになっていますか？",
+        "publisher": "環境再生保全機構",
+        "section": "A1-1：気管支の平滑筋、粘膜、内腔と発作",
+        "url": "https://www.erca.go.jp/yobou/zensoku/basic/child/09_01_01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "1. 気管支ぜん息とは？",
+        "publisher": "環境再生保全機構",
+        "section": "本文p.4「気管支ぜん息の病態」：一時的な狭窄、呼気のぜん鳴、リモデリング",
+        "url": "https://www.erca.go.jp/yobou/pamphlet/form/03/pdf/bp025.pdf",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "B-01 慢性閉塞性肺疾患（COPD）",
+        "publisher": "日本呼吸器学会",
+        "section": "「発病のメカニズム」「症状」「診断」",
+        "url": "https://www.jrs.or.jp/citizen/disease/b/b-01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "血液の基礎知識",
+        "publisher": "日本赤十字社",
+        "section": "「赤血球」「血小板」「血漿」「白血球」",
+        "url": "https://www.jrc.or.jp/mr/relate/knowledge/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病とは",
+        "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+        "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "臨床医学各論 3-C-a 気管支喘息、咳喘息",
+      "printedPage": 29,
+      "pdfPage": 35,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=35"
+    },
+    "selectionReason": {
+      "pastQuestions": [
+        "第34回 問52",
+        "第33回 問55"
+      ],
+      "criterion": "臨床医学各論 3-C-a 気管支喘息、咳喘息"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-20",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "C04",
+    "subject": "臨床医学各論",
+    "disease": "心不全",
+    "group": "heart",
+    "difficulty": "基礎",
+    "tags": [
+      "解剖学",
+      "生理学",
+      "病理学概論"
+    ],
+    "prompt": "心不全で、横になると息苦しく、上体を起こすと楽になる呼吸を何というか。",
+    "options": [
+      "過換気",
+      "起坐呼吸",
+      "喘鳴",
+      "無呼吸"
+    ],
+    "answer": 1,
+    "decisive": "横になると息苦しく、上体を起こすと楽になる呼吸を、起坐呼吸といいます。",
+    "mechanism": {
+      "anatomy": "心臓は胸のほぼ中央、やや左寄りにあり、左右の心房と心室の4つの部屋に分かれています。左心室（さしんしつ）は、左心房（さしんぼう）から受け取った血液を大動脈へ送り出します。",
+      "physiology": "肺で酸素を受け取った血液は、肺静脈から左心房に戻り、左心室を経て大動脈へ流れます。この経路を通って、酸素が全身に届けられます。",
+      "pathology": "左心室の働きが低下すると、その手前にある左心房や肺の血管に血液が滞ることがあります。この肺うっ血（はいうっけつ）によって血管内の圧が上がると、水分が血管の外へ出やすくなります。",
+      "clinical": "肺に水分がたまると呼吸がしにくくなり、息切れが起こります。横になると息苦しさが増し、上体を起こすと楽になる「起坐呼吸（きざこきゅう）」がみられることもあります。"
+    },
+    "flow": "肺静脈 → 左心房 → 左心室 → 大動脈 ／ 左心室の働きが低下する → 肺に血液が滞る → 水分が血管の外へ出る → 息切れ",
+    "optionExplanations": [
+      "過換気（かかんき）は、身体が必要とする以上に換気を行う状態です。姿勢によって息苦しさが変わる起坐呼吸とは意味が異なります。",
+      "横になると息苦しく、上体を起こすと楽になる呼吸を、起坐呼吸といいます。",
+      "喘鳴は、ヒューヒューという呼吸音を指します。横になると苦しく、上体を起こすと楽になる呼吸の名称ではありません。",
+      "無呼吸（むこきゅう）は、呼吸が一時的に止まることです。姿勢を変えると楽になる息苦しさとは異なります。"
+    ],
+    "sources": [
+      {
+        "title": "肺高血圧症",
+        "publisher": "国立循環器病研究センター",
+        "section": "1 心臓・肺の構造と働きについて／[1] 心臓の構造と働き（図1）",
+        "url": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/pph-index/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "人工弁",
+        "publisher": "日本人工臓器学会",
+        "section": "冒頭：右心系・左心系の血流、4つの弁",
+        "url": "https://www.jsao.org/public/what/what12/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "心不全とはなにか",
+        "publisher": "日本心臓財団",
+        "section": "本文・図3、図4：左心室の上流の肺うっ血、起座呼吸",
+        "url": "https://www.jhf.or.jp/check/heart_failure/02/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "血液の基礎知識",
+        "publisher": "日本赤十字社",
+        "section": "「赤血球」「血小板」「血漿」「白血球」",
+        "url": "https://www.jrc.or.jp/mr/relate/knowledge/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病とは",
+        "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+        "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "臨床医学各論 4-B-a 左心不全",
+      "printedPage": 30,
+      "pdfPage": 36,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=36"
+    },
+    "selectionReason": {
+      "pastQuestions": [
+        "第31回 問59",
+        "第32回 問61"
+      ],
+      "criterion": "臨床医学各論 4-B-a 左心不全"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-20",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "A05",
+    "subject": "解剖学",
+    "disease": "心不全",
+    "group": "heart",
+    "difficulty": "応用",
+    "tags": [
+      "生理学",
+      "病理学概論",
+      "臨床医学各論"
+    ],
+    "prompt": "心筋梗塞（しんきんこうそく：心筋への血流が途絶え組織が壊れる病気）後の68歳。左心室の収縮が低下し、横になると息苦しく、肺うっ血を認めた。肺うっ血に結び付く、左心室の上流のつながりはどれか。",
+    "options": [
+      "大静脈 → 右心房 → 右心室",
+      "肺静脈 → 左心房 → 左心室",
+      "右心室 → 肺動脈 → 肺",
+      "左心室 → 大動脈 → 全身"
+    ],
+    "answer": 1,
+    "decisive": "左心室の手前には左心房と肺静脈があり、左心室の収縮が低下すると、肺から戻る血液が滞って肺うっ血につながります。",
+    "mechanism": {
+      "anatomy": "心臓は胸のほぼ中央、やや左寄りにあり、左右の心房と心室の4つの部屋に分かれています。左心室（さしんしつ）は、左心房（さしんぼう）から受け取った血液を大動脈へ送り出します。",
+      "physiology": "肺で酸素を受け取った血液は、肺静脈から左心房に戻り、左心室を経て大動脈へ流れます。この経路を通って、酸素が全身に届けられます。",
+      "pathology": "左心室の働きが低下すると、その手前にある左心房や肺の血管に血液が滞ることがあります。この肺うっ血（はいうっけつ）によって血管内の圧が上がると、水分が血管の外へ出やすくなります。",
+      "clinical": "肺に水分がたまると呼吸がしにくくなり、息切れが起こります。横になると息苦しさが増し、上体を起こすと楽になる「起坐呼吸（きざこきゅう）」がみられることもあります。"
+    },
+    "flow": "肺静脈 → 左心房 → 左心室 → 大動脈 ／ 左心室の働きが低下する → 肺に血液が滞る → 水分が血管の外へ出る → 息切れ",
+    "optionExplanations": [
+      "大静脈から右心房、右心室へ流れるのは、全身から戻った血液です。肺から左心室へ戻る経路を示すものではありません。",
+      "左心室の手前には左心房と肺静脈があり、左心室の収縮が低下すると、肺から戻る血液が滞って肺うっ血につながります。",
+      "右心室から肺動脈を通って肺へ向かう経路自体は正しいですが、肺に血液を送り込む側の経路です。今回は、肺から左心室へ戻る側に注目します。",
+      "左心室から大動脈へ進む経路は、左心室より先の経路です。今回問われているのは、左心室に入る前に血液が滞る経路です。"
+    ],
+    "sources": [
+      {
+        "title": "肺高血圧症",
+        "publisher": "国立循環器病研究センター",
+        "section": "1 心臓・肺の構造と働きについて／[1] 心臓の構造と働き（図1）",
+        "url": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/pph-index/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "人工弁",
+        "publisher": "日本人工臓器学会",
+        "section": "冒頭：右心系・左心系の血流、4つの弁",
+        "url": "https://www.jsao.org/public/what/what12/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "心不全とはなにか",
+        "publisher": "日本心臓財団",
+        "section": "本文・図3、図4：左心室の上流の肺うっ血、起座呼吸",
+        "url": "https://www.jhf.or.jp/check/heart_failure/02/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "血液の基礎知識",
+        "publisher": "日本赤十字社",
+        "section": "「赤血球」「血小板」「血漿」「白血球」",
+        "url": "https://www.jrc.or.jp/mr/relate/knowledge/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病とは",
+        "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+        "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "解剖学 4-B-d 心房と心室／4-D-a 肺循環の静脈系",
+      "printedPage": 6,
+      "pdfPage": 12,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=12"
+    },
+    "selectionReason": {
+      "pastQuestions": [
+        "第30回 問35",
+        "第33回 問25"
+      ],
+      "criterion": "解剖学 4-B-d 心房と心室／4-D-a 肺循環の静脈系"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-20",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "P05",
+    "subject": "生理学",
+    "disease": "気管支喘息",
+    "group": "asthma",
+    "difficulty": "応用",
+    "tags": [
+      "解剖学",
+      "病理学概論",
+      "臨床医学各論"
+    ],
+    "prompt": "喘息のある20歳。発作時に息を吐く時間が長くなり、ヒューヒューという音がする。気管支拡張薬の吸入後に楽になった。呼気が長くなった主な仕組みはどれか。",
+    "options": [
+      "Hbが減って酸素を運べない",
+      "肺胞壁が破壊され元に戻らない",
+      "肺静脈が詰まり血液が戻れない",
+      "気道が狭く空気が流れにくい"
+    ],
+    "answer": 3,
+    "decisive": "呼気の延長は気道が狭くなったためであり、気管支拡張薬で楽になったことも、気道の狭窄が症状の原因であることを示しています。",
+    "mechanism": {
+      "anatomy": "気管支（きかんし）は、気管から枝分かれし、肺の中へ空気を運ぶ管です。内側は粘膜で覆われ、壁には平滑筋（へいかつきん：内臓などの壁にある筋肉）があります。",
+      "physiology": "空気は、気管支の内腔（ないくう：管の内側の空間）を通って出入りします。内腔が狭くなると空気の流れに対する抵抗が増し、空気が通りにくくなります。",
+      "pathology": "気管支喘息（きかんしぜんそく）では、気道に慢性的な炎症があります。発作時には、平滑筋の収縮、粘膜の腫れ、痰（たん）の増加によって気道がさらに狭くなります。",
+      "clinical": "狭い気道から空気を吐き出しにくくなるため、呼気（こき：吐く息）が長くなったり、喘鳴（ぜんめい：ヒューヒューという呼吸音）が聞こえたりします。喘鳴が聞こえない発作もあるため、音だけで判断することはできません。"
+    },
+    "flow": "気道を空気が通る ／ 炎症・平滑筋の収縮・粘膜の腫れ → 気道が狭くなる → 空気を吐き出しにくくなる → 呼気の延長・喘鳴",
+    "optionExplanations": [
+      "Hbが減ると酸素を運ぶ力が低下し、息切れが起こることがあります。ただし、呼気が長くなり、気管支拡張薬で改善した経過は、気道の狭窄によって説明できます。",
+      "肺胞壁の破壊は、肺気腫でみられる変化です。今回のように発作的に吐きにくくなり、気管支拡張薬で改善した症状の主な原因ではありません。",
+      "肺静脈の閉塞は、肺から心臓へ戻る血流を妨げます。今回は、気管支拡張薬で改善したことから、空気の通り道が狭くなっていたと考えます。",
+      "呼気の延長は気道が狭くなったためであり、気管支拡張薬で楽になったことも、気道の狭窄が症状の原因であることを示しています。"
+    ],
+    "sources": [
+      {
+        "title": "Q1-1 ぜん息の病気の仕組みはどのようになっていますか？",
+        "publisher": "環境再生保全機構",
+        "section": "A1-1：気管支の平滑筋、粘膜、内腔と発作",
+        "url": "https://www.erca.go.jp/yobou/zensoku/basic/child/09_01_01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "1. 気管支ぜん息とは？",
+        "publisher": "環境再生保全機構",
+        "section": "本文p.4「気管支ぜん息の病態」：一時的な狭窄、呼気のぜん鳴、リモデリング",
+        "url": "https://www.erca.go.jp/yobou/pamphlet/form/03/pdf/bp025.pdf",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "B-01 慢性閉塞性肺疾患（COPD）",
+        "publisher": "日本呼吸器学会",
+        "section": "「発病のメカニズム」「症状」「診断」",
+        "url": "https://www.jrs.or.jp/citizen/disease/b/b-01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "血液の基礎知識",
+        "publisher": "日本赤十字社",
+        "section": "「赤血球」「血小板」「血漿」「白血球」",
+        "url": "https://www.jrc.or.jp/mr/relate/knowledge/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病とは",
+        "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+        "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "生理学 4-A-b 気道、肺胞、胸郭の構造と働き／4-C-b 呼息",
+      "printedPage": 12,
+      "pdfPage": 18,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=18"
+    },
+    "selectionReason": {
+      "pastQuestions": [
+        "第34回 問52",
+        "第31回 問67"
+      ],
+      "criterion": "生理学 4-A-b 気道、肺胞、胸郭の構造と働き／4-C-b 呼息"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-20",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "D05",
+    "subject": "病理学概論",
+    "disease": "糖尿病",
+    "group": "diabetes",
+    "difficulty": "応用",
+    "tags": [
+      "解剖学",
+      "生理学",
+      "臨床医学各論"
+    ],
+    "prompt": "18歳。口渇と多尿があり、血液検査で著しい高血糖を認めた。膵島のβ細胞の破壊により、インスリン分泌が大きく減っている。高血糖の主な仕組みはどれか。",
+    "options": [
+      "インスリンの作用不足",
+      "Hbの合成材料の不足",
+      "気管支平滑筋の収縮",
+      "肺の静脈圧の上昇"
+    ],
+    "answer": 0,
+    "decisive": "β細胞の破壊でインスリンが不足すると、筋肉などの細胞が糖を取り込みにくくなり、血糖値が高くなります。",
+    "mechanism": {
+      "anatomy": "膵臓（すいぞう）は、上腹部の胃の後ろにあります。膵臓の中には膵島（すいとう：ホルモンを分泌する細胞の集まり）があり、そのβ細胞（ベータさいぼう）がインスリンを分泌します。",
+      "physiology": "インスリンは、筋肉などの細胞が血液中のブドウ糖を取り込むのを助けます。これにより、血糖値が下がります。",
+      "pathology": "この症例では、膵島のβ細胞が破壊され、インスリンの分泌が大きく減っています。インスリンの不足により糖を十分に利用できず、高血糖になります。",
+      "clinical": "著しい高血糖によって尿中の糖が増えると、水分も多く尿に出る「浸透圧利尿（しんとうあつりにょう）」が起こり、多尿や口渇につながります。ただし、血糖値が高くても症状が現れない場合があります。"
+    },
+    "flow": "インスリンが糖の取り込みを助ける ／ インスリンの作用が不足する → 血糖値が上がる → 尿中の糖と水分が増える → 多尿・口渇",
+    "optionExplanations": [
+      "β細胞の破壊でインスリンが不足すると、筋肉などの細胞が糖を取り込みにくくなり、血糖値が高くなります。",
+      "Hbの材料となる鉄が不足すると、鉄欠乏性貧血につながります。β細胞の破壊による高血糖の原因ではありません。",
+      "気管支の平滑筋が収縮すると、空気が通りにくくなります。インスリンが不足して血糖値が上がる仕組みとは別です。",
+      "肺の静脈圧が上がると、肺うっ血につながります。β細胞の破壊によってインスリンが不足する変化とは異なります。"
+    ],
+    "sources": [
+      {
+        "title": "膵臓の病気と治療について",
+        "publisher": "国立がん研究センター東病院",
+        "section": "冒頭：膵臓の位置と内分泌・外分泌",
+        "url": "https://www.ncc.go.jp/jp/ncce/clinic/hepatobiliary_and_pancreatic_surgery/050/3/20171102164745.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病治療ガイド2018–2019「1 糖尿病 疾患の考え方」",
+        "publisher": "日本糖尿病学会",
+        "section": "A 糖尿病とは・注1：膵ランゲルハンス島β細胞とインスリン作用",
+        "url": "https://www.jds.or.jp/uploads/fckeditor/files/uid000025_67756964655F323031382D323031395F30312E706466.pdf",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病とは",
+        "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+        "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "夜間頻尿診療ガイドライン［第2版］",
+        "publisher": "日本排尿機能学会・日本泌尿器科学会",
+        "section": "4 病因と発症機序／1 多尿、夜間多尿／2）多尿の原因／b 浸透圧利尿：本文pp.84–85（PDF pp.103–104）",
+        "url": "https://www.urol.or.jp/lib/files/other/guideline/37_nocturia_v2-2.pdf#page=103",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "血液の基礎知識",
+        "publisher": "日本赤十字社",
+        "section": "「赤血球」「血小板」「血漿」「白血球」",
+        "url": "https://www.jrc.or.jp/mr/relate/knowledge/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "病理学概論 2-E-a 糖代謝異常（糖尿病、糖原病）",
+      "printedPage": 16,
+      "pdfPage": 22,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=22"
+    },
+    "selectionReason": {
+      "pastQuestions": [
+        "第34回 問19",
+        "第33回 問29"
+      ],
+      "criterion": "病理学概論 2-E-a 糖代謝異常（糖尿病、糖原病）"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-20",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "C05",
+    "subject": "臨床医学各論",
+    "disease": "鉄欠乏性貧血",
+    "group": "anemia",
+    "difficulty": "応用",
+    "tags": [
+      "解剖学",
+      "生理学",
+      "病理学概論"
+    ],
+    "prompt": "月経量が多い22歳。階段で息切れし、疲れやすい。Hb 8.5 g/dL、MCV 70 fL、フェリチン 5 ng/mLと、いずれも施設の基準値より低い。症状を説明する主な仕組みはどれか。",
+    "options": [
+      "インスリン不足で血糖が高い",
+      "気道が狭く呼気の抵抗が高い",
+      "Hbが減り酸素運搬量が少ない",
+      "左心室の機能低下で肺がうっ血する"
+    ],
+    "answer": 2,
+    "decisive": "Hb・MCV・フェリチンがいずれも低いことから鉄欠乏性貧血が考えられ、Hbの減少による酸素運搬量の低下が息切れや疲れやすさにつながります。",
+    "mechanism": {
+      "anatomy": "血管内を流れる赤血球（せっけっきゅう）には、ヘモグロビン（Hb）というタンパク質が含まれています。Hbは酸素と結合し、全身に酸素を運ぶ役割を担います。",
+      "physiology": "赤血球は肺で酸素を受け取り、全身の組織に届けます。酸素と結合するHbを作るには、鉄が必要です。",
+      "pathology": "MCV（エムシーブイ：赤血球1個の平均的な大きさ）が低く、赤血球が小さい状態です。フェリチンも低いことから鉄の不足が考えられ、月経による鉄の喪失でHbを十分に作れなくなったと考えます。",
+      "clinical": "全身に届く酸素が不足すると、身体を動かすために必要なエネルギーを作りにくくなります。その結果、疲れやすさや息切れが現れることがあります。"
+    },
+    "flow": "鉄を使ってHbを作る → 酸素を全身に運ぶ ／ 鉄が不足する → Hbが減る → 運べる酸素が減る → 疲れやすさ・息切れ",
+    "optionExplanations": [
+      "インスリン不足は高血糖の原因です。今回のHb・MCV・フェリチンの低値は、鉄欠乏性貧血を示す所見です。",
+      "気道の狭窄でも息切れは起こりますが、Hb・MCV・フェリチンがそろって低い理由にはなりません。今回は、血液検査の所見から酸素運搬量の低下を考えます。",
+      "Hb・MCV・フェリチンがいずれも低いことから鉄欠乏性貧血が考えられ、Hbの減少による酸素運搬量の低下が息切れや疲れやすさにつながります。",
+      "肺うっ血も息切れの原因になりますが、今回の検査所見を説明するのは鉄欠乏性貧血です。症状だけでなく、Hb・MCV・フェリチンの低値を合わせて判断します。"
+    ],
+    "sources": [
+      {
+        "title": "血液の基礎知識",
+        "publisher": "日本赤十字社",
+        "section": "「赤血球」「血小板」「血漿」「白血球」",
+        "url": "https://www.jrc.or.jp/mr/relate/knowledge/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "貧血の原因は？",
+        "publisher": "国立長寿医療研究センター",
+        "section": "本文冒頭・1）鉄欠乏性貧血",
+        "url": "https://www.ncgg.go.jp/hospital/navi/11.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "鉄欠乏性貧血、その他の造血因子不足による貧血",
+        "publisher": "慶應義塾大学病院 KOMPAS",
+        "section": "「原因と症状」「診断」「その他の貧血因子不足による貧血」",
+        "url": "https://kompas.hosp.keio.ac.jp/disease/000022/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "5．鉄欠乏性貧血の治療指針",
+        "publisher": "日本内科学会雑誌 99巻6号（2010）",
+        "section": "抄録：小球性貧血・フェリチン低値の診断的意義（pp.1220–1225掲載）",
+        "url": "https://www.jstage.jst.go.jp/article/naika/99/6/99_1220/_article/-char/ja/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病とは",
+        "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+        "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "臨床医学各論 8-A-a 鉄欠乏性貧血",
+      "printedPage": 33,
+      "pdfPage": 39,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=39"
+    },
+    "selectionReason": {
+      "pastQuestions": [
+        "第31回 問61",
+        "第32回 問56",
+        "第33回 問66"
+      ],
+      "criterion": "臨床医学各論 8-A-a 鉄欠乏性貧血"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-20",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "A06",
+    "subject": "解剖学",
+    "disease": "心不全",
+    "group": "heart",
+    "difficulty": "基礎",
+    "tags": [
+      "生理学",
+      "病理学概論",
+      "臨床医学各論"
+    ],
+    "prompt": "左心房と左心室の間にある弁はどれか。",
+    "options": [
+      "三尖弁",
+      "大動脈弁",
+      "僧帽弁",
+      "肺動脈弁"
+    ],
+    "answer": 2,
+    "decisive": "僧帽弁（そうぼうべん）は、左心房から左心室へ血液が流れる入口にあります。",
+    "mechanism": {
+      "anatomy": "心臓は胸のほぼ中央、やや左寄りにあり、左右の心房と心室の4つの部屋に分かれています。左心室（さしんしつ）は、左心房（さしんぼう）から受け取った血液を大動脈へ送り出します。",
+      "physiology": "左心室が血液を受け取るとき、僧帽弁が開きます。左心室が収縮すると弁が閉じ、血液の逆流を防ぎます。",
+      "pathology": "僧帽弁が十分に閉じないと、左心室の収縮時に血液の一部が左心房へ逆流します。",
+      "clinical": "逆流が強くなって左心房の圧が上がると、肺の血管にも圧が伝わり、息切れが現れることがあります。"
+    },
+    "flow": "左心室の収縮時に僧帽弁が閉じる → 閉じ方が不十分だと左心房へ逆流 → 肺うっ血による息切れ",
+    "optionExplanations": [
+      "三尖弁（さんせんべん）は右心房と右心室の間にあります。",
+      "大動脈弁は左心室の出口にあり、大動脈との境に位置します。",
+      "僧帽弁（そうぼうべん）は、左心房から左心室へ血液が流れる入口にあります。",
+      "肺動脈弁は右心室の出口にあり、肺動脈との境に位置します。"
+    ],
+    "sources": [
+      {
+        "title": "人工弁",
+        "publisher": "日本人工臓器学会",
+        "section": "冒頭：右心系・左心系の血流、4つの弁",
+        "url": "https://www.jsao.org/public/what/what12/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "解剖学 4-B-e 心臓の弁",
+      "printedPage": 5,
+      "pdfPage": 11,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=11"
+    },
+    "selectionReason": {
+      "pastQuestions": [],
+      "criterion": "解剖学 4-B-e 心臓の弁"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-24",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "P06",
+    "subject": "生理学",
+    "disease": "心不全",
+    "group": "heart",
+    "difficulty": "基礎",
+    "tags": [
+      "解剖学",
+      "病理学概論",
+      "臨床医学各論"
+    ],
+    "prompt": "全身から戻った血液が、右心室から肺へ向かうときに通る血管はどれか。",
+    "options": [
+      "大動脈",
+      "肺動脈",
+      "肺静脈",
+      "大静脈"
+    ],
+    "answer": 1,
+    "decisive": "右心室を出た血液は、肺動脈を通って肺の毛細血管に届き、そこで酸素を受け取ります。",
+    "mechanism": {
+      "anatomy": "心臓は胸のほぼ中央、やや左寄りにあり、左右の心房と心室の4つの部屋に分かれています。左心室（さしんしつ）は、左心房（さしんぼう）から受け取った血液を大動脈へ送り出します。",
+      "physiology": "肺で酸素を受け取った血液は、肺静脈から左心房に戻り、左心室を経て大動脈へ流れます。この経路を通って、酸素が全身に届けられます。",
+      "pathology": "左心室の働きが低下すると、その手前にある左心房や肺の血管に血液が滞ることがあります。この肺うっ血（はいうっけつ）によって血管内の圧が上がると、水分が血管の外へ出やすくなります。",
+      "clinical": "肺に水分がたまると呼吸がしにくくなり、息切れが起こります。横になると息苦しさが増し、上体を起こすと楽になる「起坐呼吸（きざこきゅう）」がみられることもあります。"
+    },
+    "flow": "肺静脈 → 左心房 → 左心室 → 大動脈 ／ 左心室の働きが低下する → 肺に血液が滞る → 水分が血管の外へ出る → 息切れ",
+    "optionExplanations": [
+      "大動脈には、肺で酸素を受け取り、左心室を出た血液が流れます。",
+      "右心室を出た血液は、肺動脈を通って肺の毛細血管に届き、そこで酸素を受け取ります。",
+      "肺静脈は、肺で酸素を受け取った血液を左心房へ運びます。",
+      "大静脈は、全身から戻ってきた血液を右心房へ運びます。"
+    ],
+    "sources": [
+      {
+        "title": "人工弁",
+        "publisher": "日本人工臓器学会",
+        "section": "冒頭：右心系・左心系の血流、4つの弁",
+        "url": "https://www.jsao.org/public/what/what12/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "生理学 3-B-a 体循環と肺循環",
+      "printedPage": 11,
+      "pdfPage": 17,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=17"
+    },
+    "selectionReason": {
+      "pastQuestions": [],
+      "criterion": "生理学 3-B-a 体循環と肺循環"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-24",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "D06",
+    "subject": "病理学概論",
+    "disease": "心不全",
+    "group": "heart",
+    "difficulty": "基礎",
+    "tags": [
+      "解剖学",
+      "生理学",
+      "臨床医学各論"
+    ],
+    "prompt": "心不全で脚の静脈に血液が滞ると、浮腫（ふしゅ：むくみ）が生じやすい。組織に水がたまる仕組みはどれか。",
+    "options": [
+      "毛細血管から組織へ出る水が増える",
+      "組織からリンパ管へ戻る水が増える",
+      "組織から毛細血管へ戻る水が増える",
+      "毛細血管から組織へ出る水が減る"
+    ],
+    "answer": 0,
+    "decisive": "静脈側の圧が上がると毛細血管の内圧も上がり、水が血管の外へ押し出されやすくなります。",
+    "mechanism": {
+      "anatomy": "脚の皮下組織には毛細血管が広がり、そこを通った血液は静脈を経て右心房へ戻ります。",
+      "physiology": "毛細血管から組織に出た水の一部は、リンパ管に回収されて血液に戻ります。",
+      "pathology": "右心不全では、全身から心臓に戻る血液が静脈に滞ります。毛細血管の圧が上がり、水が組織に移りやすくなります。",
+      "clinical": "皮下組織に水がたまると、脚がむくむことがあります。診察では左右の脚を見比べ、触れて確かめます。"
+    },
+    "flow": "静脈に血液が滞る → 毛細血管の圧が上がる → 組織に水がたまる → 脚がむくむ",
+    "optionExplanations": [
+      "静脈側の圧が上がると毛細血管の内圧も上がり、水が血管の外へ押し出されやすくなります。",
+      "リンパ管へ戻る水が増えると、組織にたまった水は回収されます。",
+      "水が血管内に戻る方向の変化では、組織の水分は減ります。",
+      "血管の外へ出る水が減ると、組織には水がたまりにくくなります。"
+    ],
+    "sources": [
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "人工弁",
+        "publisher": "日本人工臓器学会",
+        "section": "冒頭：右心系・左心系の血流、4つの弁",
+        "url": "https://www.jsao.org/public/what/what12/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "2026年度シラバス",
+        "publisher": "人間環境大学",
+        "section": "循環器系・毛細血管とリンパ（細目④・⑤）",
+        "url": "https://irweb.kawahara.ac.jp/uhe_syllabus/SyllabusDetail.aspx?jc=BE1101&jn=2026",
+        "checkedAt": "2026-11-24"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "病理学概論 4-D-c 浮腫の発生機序",
+      "printedPage": 18,
+      "pdfPage": 24,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=24"
+    },
+    "selectionReason": {
+      "pastQuestions": [],
+      "criterion": "病理学概論 4-D-c 浮腫の発生機序"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-24",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "C06",
+    "subject": "臨床医学各論",
+    "disease": "心不全",
+    "group": "heart",
+    "difficulty": "基礎",
+    "tags": [
+      "解剖学",
+      "生理学",
+      "病理学概論"
+    ],
+    "prompt": "右心不全で全身の静脈に血液が滞ったとき、現れやすい所見はどれか。",
+    "options": [
+      "呼気の延長",
+      "尿糖の増加",
+      "血清フェリチンの低下",
+      "両下腿の浮腫"
+    ],
+    "answer": 3,
+    "decisive": "全身の静脈に血液が滞ると、両下腿（りょうかたい：両膝から足首まで）の皮下に水分がたまり、むくむことがあります。",
+    "mechanism": {
+      "anatomy": "脚の皮下組織には毛細血管が広がり、そこを通った血液は静脈を経て右心房へ戻ります。",
+      "physiology": "毛細血管から組織に出た水の一部は、リンパ管に回収されて血液に戻ります。",
+      "pathology": "右心不全では、全身から心臓に戻る血液が静脈に滞ります。毛細血管の圧が上がり、水が組織に移りやすくなります。",
+      "clinical": "皮下組織に水がたまると、脚がむくむことがあります。診察では左右の脚を見比べ、触れて確かめます。"
+    },
+    "flow": "静脈に血液が滞る → 毛細血管の圧が上がる → 組織に水がたまる → 脚がむくむ",
+    "optionExplanations": [
+      "呼気が長くなるのは、喘息などで気道が狭くなったときにみられる所見です。",
+      "尿糖の増加は著しい高血糖などでみられます。静脈に血液が滞ることから直接は説明できません。",
+      "血清フェリチンの低下は体内の貯蔵鉄が減ったときの所見です。",
+      "全身の静脈に血液が滞ると、両下腿（りょうかたい：両膝から足首まで）の皮下に水分がたまり、むくむことがあります。"
+    ],
+    "sources": [
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "人工弁",
+        "publisher": "日本人工臓器学会",
+        "section": "冒頭：右心系・左心系の血流、4つの弁",
+        "url": "https://www.jsao.org/public/what/what12/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "2026年度シラバス",
+        "publisher": "人間環境大学",
+        "section": "循環器系・毛細血管とリンパ（細目④・⑤）",
+        "url": "https://irweb.kawahara.ac.jp/uhe_syllabus/SyllabusDetail.aspx?jc=BE1101&jn=2026",
+        "checkedAt": "2026-11-24"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "糖尿病とは",
+        "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+        "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "鉄欠乏性貧血、その他の造血因子不足による貧血",
+        "publisher": "慶應義塾大学病院 KOMPAS",
+        "section": "「原因と症状」「診断」「その他の貧血因子不足による貧血」",
+        "url": "https://kompas.hosp.keio.ac.jp/disease/000022/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "臨床医学各論 4-B-b 右心不全",
+      "printedPage": 30,
+      "pdfPage": 36,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=36"
+    },
+    "selectionReason": {
+      "pastQuestions": [],
+      "criterion": "臨床医学各論 4-B-b 右心不全"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-24",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "G01",
+    "subject": "臨床医学総論",
+    "disease": "鉄欠乏性貧血",
+    "group": "anemia",
+    "difficulty": "基礎",
+    "tags": [
+      "解剖学",
+      "生理学",
+      "病理学概論",
+      "臨床医学各論"
+    ],
+    "prompt": "貧血を疑って診察した。次のうち、自覚症状（じかくしょうじょう）に当たるのはどれか。",
+    "options": [
+      "採血で測定したヘモグロビン低値",
+      "本人が訴えた階段での息切れ",
+      "診察時に数えた脈拍数の増加",
+      "診察者が確認した顔色の悪さ"
+    ],
+    "answer": 1,
+    "decisive": "自覚症状は本人が感じる変化で、この場合は階段を上ったときの息切れです。",
+    "mechanism": {
+      "anatomy": "血管内を流れる赤血球（せっけっきゅう）には、ヘモグロビン（Hb）というタンパク質が含まれています。Hbは酸素と結合し、全身に酸素を運ぶ役割を担います。",
+      "physiology": "赤血球は肺で酸素を受け取り、全身の組織に届けます。酸素と結合するHbを作るには、鉄が必要です。",
+      "pathology": "鉄欠乏性貧血（てつけつぼうせいひんけつ）では、鉄が不足してHbを十分に作れなくなります。そのため、血液が運べる酸素の量が減ります。",
+      "clinical": "全身に届く酸素が不足すると、身体を動かすために必要なエネルギーを作りにくくなります。その結果、疲れやすさや息切れが現れることがあります。"
+    },
+    "flow": "鉄を使ってHbを作る → 酸素を全身に運ぶ ／ 鉄が不足する → Hbが減る → 運べる酸素が減る → 疲れやすさ・息切れ",
+    "optionExplanations": [
+      "ヘモグロビン値は採血で測定する検査所見です。",
+      "自覚症状は本人が感じる変化で、この場合は階段を上ったときの息切れです。",
+      "脈拍数は診察者が数えて確認できる身体所見です。",
+      "診察者が目で確認した顔色の変化は他覚所見（たかくしょけん）です。"
+    ],
+    "sources": [
+      {
+        "title": "診察",
+        "publisher": "東京大学保健センター",
+        "section": "検査の概要・診察所見の見方・その他（よくある所見）",
+        "url": "https://www.hc.u-tokyo.ac.jp/checkupresult/explanation/pe/",
+        "checkedAt": "2026-11-24"
+      },
+      {
+        "title": "鉄欠乏性貧血、その他の造血因子不足による貧血",
+        "publisher": "慶應義塾大学病院 KOMPAS",
+        "section": "「原因と症状」「診断」「その他の貧血因子不足による貧血」",
+        "url": "https://kompas.hosp.keio.ac.jp/disease/000022/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "臨床医学総論 2-A-c③ 自覚症状",
+      "printedPage": 22,
+      "pdfPage": 28,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=28"
+    },
+    "selectionReason": {
+      "pastQuestions": [],
+      "criterion": "臨床医学総論 2-A-c③ 自覚症状"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-24",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "G02",
+    "subject": "臨床医学総論",
+    "disease": "気管支喘息",
+    "group": "asthma",
+    "difficulty": "基礎",
+    "tags": [
+      "解剖学",
+      "生理学",
+      "病理学概論",
+      "臨床医学各論"
+    ],
+    "prompt": "喘息が疑われる患者の胸部で、呼吸に伴う音を確かめる診察法はどれか。",
+    "options": [
+      "視診",
+      "触診",
+      "打診",
+      "聴診"
+    ],
+    "answer": 3,
+    "decisive": "聴診（ちょうしん）では胸に聴診器を当て、息を吸うときと吐くときの音を聴きます。",
+    "mechanism": {
+      "anatomy": "気管支（きかんし）は、気管から枝分かれし、肺の中へ空気を運ぶ管です。内側は粘膜で覆われ、壁には平滑筋（へいかつきん：内臓などの壁にある筋肉）があります。",
+      "physiology": "空気は、気管支の内腔（ないくう：管の内側の空間）を通って出入りします。内腔が狭くなると空気の流れに対する抵抗が増し、空気が通りにくくなります。",
+      "pathology": "気管支喘息（きかんしぜんそく）では、気道に慢性的な炎症があります。発作時には、平滑筋の収縮、粘膜の腫れ、痰（たん）の増加によって気道がさらに狭くなります。",
+      "clinical": "狭い気道から空気を吐き出しにくくなるため、呼気（こき：吐く息）が長くなったり、喘鳴（ぜんめい：ヒューヒューという呼吸音）が聞こえたりします。喘鳴が聞こえない発作もあるため、音だけで判断することはできません。"
+    },
+    "flow": "気道を空気が通る ／ 炎症・平滑筋の収縮・粘膜の腫れ → 気道が狭くなる → 空気を吐き出しにくくなる → 呼気の延長・喘鳴",
+    "optionExplanations": [
+      "視診（ししん）では、胸の動きや姿勢などを目で観察します。",
+      "触診（しょくしん）では、手で触れて胸の動きなどを確かめます。",
+      "打診（だしん）では、身体の表面を軽くたたいて響きを調べます。",
+      "聴診（ちょうしん）では胸に聴診器を当て、息を吸うときと吐くときの音を聴きます。"
+    ],
+    "sources": [
+      {
+        "title": "診察",
+        "publisher": "東京大学保健センター",
+        "section": "検査の概要・診察所見の見方・その他（よくある所見）",
+        "url": "https://www.hc.u-tokyo.ac.jp/checkupresult/explanation/pe/",
+        "checkedAt": "2026-11-24"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "臨床医学総論 2-E-b① 聴診／呼吸音",
+      "printedPage": 23,
+      "pdfPage": 29,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=29"
+    },
+    "selectionReason": {
+      "pastQuestions": [],
+      "criterion": "臨床医学総論 2-E-b① 聴診／呼吸音"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-24",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "G03",
+    "subject": "臨床医学総論",
+    "disease": "心不全",
+    "group": "heart",
+    "difficulty": "基礎",
+    "tags": [
+      "解剖学",
+      "生理学",
+      "病理学概論",
+      "臨床医学各論"
+    ],
+    "prompt": "脚のむくみを触診で確かめるのは、どの操作か。",
+    "options": [
+      "すねを指で押し、くぼみの残り方を調べる",
+      "左右の脚を見比べて、皮膚の色を調べる",
+      "巻尺を当てて、左右のふくらはぎの周径を測る",
+      "脚のむくみに気付いた時期を本人に尋ねる"
+    ],
+    "answer": 0,
+    "decisive": "皮膚を指で押して、圧痕（あっこん：押した後に残るくぼみ）の有無を確かめるのは触診です。",
+    "mechanism": {
+      "anatomy": "脚の皮下組織には毛細血管が広がり、そこを通った血液は静脈を経て右心房へ戻ります。",
+      "physiology": "毛細血管から組織に出た水の一部は、リンパ管に回収されて血液に戻ります。",
+      "pathology": "右心不全では、全身から心臓に戻る血液が静脈に滞ります。毛細血管の圧が上がり、水が組織に移りやすくなります。",
+      "clinical": "皮下組織に水がたまると、脚がむくむことがあります。診察では左右の脚を見比べ、触れて確かめます。"
+    },
+    "flow": "静脈に血液が滞る → 毛細血管の圧が上がる → 組織に水がたまる → 脚がむくむ",
+    "optionExplanations": [
+      "皮膚を指で押して、圧痕（あっこん：押した後に残るくぼみ）の有無を確かめるのは触診です。",
+      "左右差や皮膚の色を目で確かめる方法は視診です。",
+      "巻尺でふくらはぎの太さを数値にするのは身体計測です。",
+      "むくみの経過を本人の言葉で聞き取るのは医療面接です。"
+    ],
+    "sources": [
+      {
+        "title": "診察",
+        "publisher": "東京大学保健センター",
+        "section": "検査の概要・診察所見の見方・その他（よくある所見）",
+        "url": "https://www.hc.u-tokyo.ac.jp/checkupresult/explanation/pe/",
+        "checkedAt": "2026-11-24"
+      },
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "人工弁",
+        "publisher": "日本人工臓器学会",
+        "section": "冒頭：右心系・左心系の血流、4つの弁",
+        "url": "https://www.jsao.org/public/what/what12/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "2026年度シラバス",
+        "publisher": "人間環境大学",
+        "section": "循環器系・毛細血管とリンパ（細目④・⑤）",
+        "url": "https://irweb.kawahara.ac.jp/uhe_syllabus/SyllabusDetail.aspx?jc=BE1101&jn=2026",
+        "checkedAt": "2026-11-24"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "臨床医学総論 2-F-d① 触診／皮膚・皮下組織",
+      "printedPage": 23,
+      "pdfPage": 29,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=29"
+    },
+    "selectionReason": {
+      "pastQuestions": [],
+      "criterion": "臨床医学総論 2-F-d① 触診／皮膚・皮下組織"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-24",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "G04",
+    "subject": "臨床医学総論",
+    "disease": "気管支喘息",
+    "group": "asthma",
+    "difficulty": "基礎",
+    "tags": [
+      "解剖学",
+      "生理学",
+      "病理学概論",
+      "臨床医学各論"
+    ],
+    "prompt": "喘息の発作を誘発する状況を知るために、医療面接で尋ねる質問はどれか。",
+    "options": [
+      "息苦しさは何分続きますか",
+      "最初の発作は何歳のときですか",
+      "どんなときに咳や息苦しさが出ますか",
+      "息苦しくて休んだ日は何日ありますか"
+    ],
+    "answer": 2,
+    "decisive": "運動やほこりとの接触など、症状が出る直前の状況を聞くと、発作のきっかけを探れます。",
+    "mechanism": {
+      "anatomy": "気管支（きかんし）は、気管から枝分かれし、肺の中へ空気を運ぶ管です。内側は粘膜で覆われ、壁には平滑筋（へいかつきん：内臓などの壁にある筋肉）があります。",
+      "physiology": "空気は、気管支の内腔（ないくう：管の内側の空間）を通って出入りします。内腔が狭くなると空気の流れに対する抵抗が増し、空気が通りにくくなります。",
+      "pathology": "気管支喘息（きかんしぜんそく）では、気道に慢性的な炎症があります。発作時には、平滑筋の収縮、粘膜の腫れ、痰（たん）の増加によって気道がさらに狭くなります。",
+      "clinical": "狭い気道から空気を吐き出しにくくなるため、呼気（こき：吐く息）が長くなったり、喘鳴（ぜんめい：ヒューヒューという呼吸音）が聞こえたりします。喘鳴が聞こえない発作もあるため、音だけで判断することはできません。"
+    },
+    "flow": "気道を空気が通る ／ 炎症・平滑筋の収縮・粘膜の腫れ → 気道が狭くなる → 空気を吐き出しにくくなる → 呼気の延長・喘鳴",
+    "optionExplanations": [
+      "この質問で分かるのは、発作が続く時間です。",
+      "この質問は初めて発作を経験した年齢を尋ねています。",
+      "運動やほこりとの接触など、症状が出る直前の状況を聞くと、発作のきっかけを探れます。",
+      "欠席や欠勤の日数を聞くと、生活への影響が分かります。"
+    ],
+    "sources": [
+      {
+        "title": "救急外来で出くわす症候別疾患：呼吸困難",
+        "publisher": "九州大学附属図書館",
+        "section": "気管支喘息・心不全",
+        "url": "https://guides.lib.kyushu-u.ac.jp/c.php?g=774989&p=5559082",
+        "checkedAt": "2026-11-24"
+      },
+      {
+        "title": "ぜん息",
+        "publisher": "国立成育医療研究センター",
+        "section": "「ぜん息ってなに？」「呼吸機能検査」",
+        "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "臨床医学総論 2-B-a 医療面接／意義と方法",
+      "printedPage": 22,
+      "pdfPage": 28,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=28"
+    },
+    "selectionReason": {
+      "pastQuestions": [],
+      "criterion": "臨床医学総論 2-B-a 医療面接／意義と方法"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-24",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "G05",
+    "subject": "臨床医学総論",
+    "disease": "糖尿病",
+    "group": "diabetes",
+    "difficulty": "基礎",
+    "tags": [
+      "解剖学",
+      "生理学",
+      "病理学概論",
+      "臨床医学各論"
+    ],
+    "prompt": "口渇（こうかつ：喉の渇き）を訴える人を診察した。他の人も測定して確かめられる所見はどれか。",
+    "options": [
+      "本人が感じる喉の渇き",
+      "採血で確認した高血糖",
+      "本人が感じる身体のだるさ",
+      "本人が感じる目のかすみ"
+    ],
+    "answer": 1,
+    "decisive": "血糖値は血液を調べて数値で確かめられるため、客観的な検査所見です。",
+    "mechanism": {
+      "anatomy": "膵臓（すいぞう）は、上腹部の胃の後ろにあります。膵臓の中には膵島（すいとう：ホルモンを分泌する細胞の集まり）があり、そのβ細胞（ベータさいぼう）がインスリンを分泌します。",
+      "physiology": "インスリンは、筋肉などの細胞が血液中のブドウ糖を取り込むのを助けます。これにより、血糖値が下がります。",
+      "pathology": "糖尿病では、インスリンの分泌が減ったり、インスリンが効きにくくなったりします。その結果、糖を十分に利用できず、血糖値が高くなります。",
+      "clinical": "著しい高血糖によって尿中の糖が増えると、水分も多く尿に出る「浸透圧利尿（しんとうあつりにょう）」が起こり、多尿や口渇につながります。ただし、血糖値が高くても症状が現れない場合があります。"
+    },
+    "flow": "インスリンが糖の取り込みを助ける ／ インスリンの作用が不足する → 血糖値が上がる → 尿中の糖と水分が増える → 多尿・口渇",
+    "optionExplanations": [
+      "喉が渇くという感覚は、本人から聞き取る自覚症状です。",
+      "血糖値は血液を調べて数値で確かめられるため、客観的な検査所見です。",
+      "身体がだるいという感覚は、本人が感じた自覚症状です。",
+      "目がかすむという訴えは自覚症状です。視力検査の測定値とは区別します。"
+    ],
+    "sources": [
+      {
+        "title": "診察",
+        "publisher": "東京大学保健センター",
+        "section": "検査の概要・診察所見の見方・その他（よくある所見）",
+        "url": "https://www.hc.u-tokyo.ac.jp/checkupresult/explanation/pe/",
+        "checkedAt": "2026-11-24"
+      },
+      {
+        "title": "糖尿病とは",
+        "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+        "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+        "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "臨床医学総論 2-A-c④ 他覚所見",
+      "printedPage": 22,
+      "pdfPage": 28,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=28"
+    },
+    "selectionReason": {
+      "pastQuestions": [],
+      "criterion": "臨床医学総論 2-A-c④ 他覚所見"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-24",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  },
+  {
+    "id": "G06",
+    "subject": "臨床医学総論",
+    "disease": "心不全",
+    "group": "heart",
+    "difficulty": "応用",
+    "tags": [
+      "解剖学",
+      "生理学",
+      "病理学概論",
+      "臨床医学各論"
+    ],
+    "prompt": "心不全のある人が「夜、布団に入ると息が苦しくなる」と話した。起坐呼吸（きざこきゅう）の有無を確かめる質問はどれか。",
+    "options": [
+      "眠ってから何時間で目が覚めますか",
+      "どのくらい歩くと息切れしますか",
+      "息を吐くときに音がしますか",
+      "横になったままより、上体を起こすと楽ですか"
+    ],
+    "answer": 3,
+    "decisive": "「布団に入ると」という訴えから姿勢に着目し、上体を起こすと呼吸が楽になるかを確かめます。",
+    "mechanism": {
+      "anatomy": "心臓は胸のほぼ中央、やや左寄りにあり、左右の心房と心室の4つの部屋に分かれています。左心室（さしんしつ）は、左心房（さしんぼう）から受け取った血液を大動脈へ送り出します。",
+      "physiology": "肺で酸素を受け取った血液は、肺静脈から左心房に戻り、左心室を経て大動脈へ流れます。この経路を通って、酸素が全身に届けられます。",
+      "pathology": "左心室の働きが低下すると、その手前にある左心房や肺の血管に血液が滞ることがあります。この肺うっ血（はいうっけつ）によって血管内の圧が上がると、水分が血管の外へ出やすくなります。",
+      "clinical": "肺に水分がたまると呼吸がしにくくなり、息切れが起こります。横になると息苦しさが増し、上体を起こすと楽になる「起坐呼吸（きざこきゅう）」がみられることもあります。"
+    },
+    "flow": "肺静脈 → 左心房 → 左心室 → 大動脈 ／ 左心室の働きが低下する → 肺に血液が滞る → 水分が血管の外へ出る → 息切れ",
+    "optionExplanations": [
+      "発症までの時間は夜間の症状の把握に役立ちますが、姿勢との関係は分かりません。",
+      "歩行距離を聞くと、運動時にどれくらい息切れするかが分かります。",
+      "呼気に伴う音を聞く質問は、気道が狭くなっている可能性を探るものです。",
+      "「布団に入ると」という訴えから姿勢に着目し、上体を起こすと呼吸が楽になるかを確かめます。"
+    ],
+    "sources": [
+      {
+        "title": "3. 心不全の症状",
+        "publisher": "日本循環器学会",
+        "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+        "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      },
+      {
+        "title": "救急外来で出くわす症候別疾患：呼吸困難",
+        "publisher": "九州大学附属図書館",
+        "section": "気管支喘息・心不全",
+        "url": "https://guides.lib.kyushu-u.ac.jp/c.php?g=774989&p=5559082",
+        "checkedAt": "2026-11-24"
+      },
+      {
+        "title": "人工弁",
+        "publisher": "日本人工臓器学会",
+        "section": "冒頭：右心系・左心系の血流、4つの弁",
+        "url": "https://www.jsao.org/public/what/what12/",
+        "checkedAt": "2026-11-20",
+        "verification": "AIがリンク先本文を確認。教員未確認"
+      }
+    ],
+    "standard": {
+      "edition": "2026年版（確定版）",
+      "target": "第35回（2027年2月）",
+      "item": "臨床医学総論 1-D-e 呼吸困難",
+      "printedPage": 21,
+      "pdfPage": 27,
+      "url": "https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=27"
+    },
+    "selectionReason": {
+      "pastQuestions": [],
+      "criterion": "臨床医学総論 1-D-e 呼吸困難"
+    },
+    "verification": {
+      "status": "ai_checked",
+      "publish": true,
+      "aiCheckedAt": "2026-11-24",
+      "teacherStatus": "未確認",
+      "teacherName": null,
+      "teacherCheckedAt": null,
+      "checks": [
+        "正答が1つ",
+        "誤答3肢の意味と条件",
+        "4段階の因果関係",
+        "出典本文",
+        "出題基準項目"
+      ]
+    }
+  }
+]
