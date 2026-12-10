@@ -1,0 +1,228 @@
+{
+  "blood": {
+    "title": "血液の基礎知識",
+    "publisher": "日本赤十字社",
+    "section": "「赤血球」「血小板」「血漿」「白血球」",
+    "url": "https://www.jrc.or.jp/mr/relate/knowledge/",
+    "checkedAt": "2026-11-20",
+    "verification": "AIがリンク先本文を確認。教員未確認"
+  },
+  "anemia": {
+    "title": "貧血の原因は？",
+    "publisher": "国立長寿医療研究センター",
+    "section": "本文冒頭・1）鉄欠乏性貧血",
+    "url": "https://www.ncgg.go.jp/hospital/navi/11.html",
+    "checkedAt": "2026-11-20",
+    "verification": "AIがリンク先本文を確認。教員未確認"
+  },
+  "iron": {
+    "title": "鉄欠乏性貧血、その他の造血因子不足による貧血",
+    "publisher": "慶應義塾大学病院 KOMPAS",
+    "section": "「原因と症状」「診断」「その他の貧血因子不足による貧血」",
+    "url": "https://kompas.hosp.keio.ac.jp/disease/000022/",
+    "checkedAt": "2026-11-20",
+    "verification": "AIがリンク先本文を確認。教員未確認"
+  },
+  "ida": {
+    "title": "5．鉄欠乏性貧血の治療指針",
+    "publisher": "日本内科学会雑誌 99巻6号（2010）",
+    "section": "抄録：小球性貧血・フェリチン低値の診断的意義（pp.1220–1225掲載）",
+    "url": "https://www.jstage.jst.go.jp/article/naika/99/6/99_1220/_article/-char/ja/",
+    "checkedAt": "2026-11-20",
+    "verification": "AIがリンク先本文を確認。教員未確認"
+  },
+  "pancreas": {
+    "title": "膵臓の病気と治療について",
+    "publisher": "国立がん研究センター東病院",
+    "section": "冒頭：膵臓の位置と内分泌・外分泌",
+    "url": "https://www.ncc.go.jp/jp/ncce/clinic/hepatobiliary_and_pancreatic_surgery/050/3/20171102164745.html",
+    "checkedAt": "2026-11-20",
+    "verification": "AIがリンク先本文を確認。教員未確認"
+  },
+  "dmguide": {
+    "title": "糖尿病治療ガイド2018–2019「1 糖尿病 疾患の考え方」",
+    "publisher": "日本糖尿病学会",
+    "section": "A 糖尿病とは・注1：膵ランゲルハンス島β細胞とインスリン作用",
+    "url": "https://www.jds.or.jp/uploads/fckeditor/files/uid000025_67756964655F323031382D323031395F30312E706466.pdf",
+    "checkedAt": "2026-11-20",
+    "verification": "AIがリンク先本文を確認。教員未確認"
+  },
+  "dm": {
+    "title": "糖尿病とは",
+    "publisher": "国立健康危機管理研究機構 糖尿病情報センター",
+    "section": "「血糖とインスリンについて」「インスリンが十分に働かない」「糖尿病の症状」「1型糖尿病・2型糖尿病」",
+    "url": "https://dmic.jihs.go.jp/general/about-dm/010/010/01.html",
+    "checkedAt": "2026-11-20",
+    "verification": "AIがリンク先本文を確認。教員未確認"
+  },
+  "urine": {
+    "title": "夜間頻尿診療ガイドライン［第2版］",
+    "publisher": "日本排尿機能学会・日本泌尿器科学会",
+    "section": "4 病因と発症機序／1 多尿、夜間多尿／2）多尿の原因／b 浸透圧利尿：本文pp.84–85（PDF pp.103–104）",
+    "url": "https://www.urol.or.jp/lib/files/other/guideline/37_nocturia_v2-2.pdf#page=103",
+    "checkedAt": "2026-11-20",
+    "verification": "AIがリンク先本文を確認。教員未確認"
+  },
+  "asthma": {
+    "title": "Q1-1 ぜん息の病気の仕組みはどのようになっていますか？",
+    "publisher": "環境再生保全機構",
+    "section": "A1-1：気管支の平滑筋、粘膜、内腔と発作",
+    "url": "https://www.erca.go.jp/yobou/zensoku/basic/child/09_01_01.html",
+    "checkedAt": "2026-11-20",
+    "verification": "AIがリンク先本文を確認。教員未確認"
+  },
+  "asthma2": {
+    "title": "ぜん息",
+    "publisher": "国立成育医療研究センター",
+    "section": "「ぜん息ってなに？」「呼吸機能検査」",
+    "url": "https://www.ncchd.go.jp/hospital/sickness/children/allergy/asthma.html",
+    "checkedAt": "2026-11-20",
+    "verification": "AIがリンク先本文を確認。教員未確認"
+  },
+  "wheeze": {
+    "title": "1. 気管支ぜん息とは？",
+    "publisher": "環境再生保全機構",
+    "section": "本文p.4「気管支ぜん息の病態」：一時的な狭窄、呼気のぜん鳴、リモデリング",
+    "url": "https://www.erca.go.jp/yobou/pamphlet/form/03/pdf/bp025.pdf",
+    "checkedAt": "2026-11-20",
+    "verification": "AIがリンク先本文を確認。教員未確認"
+  },
+  "copd": {
+    "title": "B-01 慢性閉塞性肺疾患（COPD）",
+    "publisher": "日本呼吸器学会",
+    "section": "「発病のメカニズム」「症状」「診断」",
+    "url": "https://www.jrs.or.jp/citizen/disease/b/b-01.html",
+    "checkedAt": "2026-11-20",
+    "verification": "AIがリンク先本文を確認。教員未確認"
+  },
+  "heart": {
+    "title": "肺高血圧症",
+    "publisher": "国立循環器病研究センター",
+    "section": "1 心臓・肺の構造と働きについて／[1] 心臓の構造と働き（図1）",
+    "url": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/pph-index/",
+    "checkedAt": "2026-11-20",
+    "verification": "AIがリンク先本文を確認。教員未確認"
+  },
+  "valve": {
+    "title": "人工弁",
+    "publisher": "日本人工臓器学会",
+    "section": "冒頭：右心系・左心系の血流、4つの弁",
+    "url": "https://www.jsao.org/public/what/what12/",
+    "checkedAt": "2026-11-20",
+    "verification": "AIがリンク先本文を確認。教員未確認"
+  },
+  "hf": {
+    "title": "3. 心不全の症状",
+    "publisher": "日本循環器学会",
+    "section": "a 血液を送り出す能力の低下による症状／b 血液のうっ滞によって起こる症状",
+    "url": "https://www.j-circ.or.jp/sikkanpg/case/case2/about3.htm",
+    "checkedAt": "2026-11-20",
+    "verification": "AIがリンク先本文を確認。教員未確認"
+  },
+  "hf2": {
+    "title": "心不全とはなにか",
+    "publisher": "日本心臓財団",
+    "section": "本文・図3、図4：左心室の上流の肺うっ血、起座呼吸",
+    "url": "https://www.jhf.or.jp/check/heart_failure/02/",
+    "checkedAt": "2026-11-20",
+    "verification": "AIがリンク先本文を確認。教員未確認"
+  },
+  "exam": {
+    "title": "診察",
+    "publisher": "東京大学保健センター",
+    "section": "検査の概要・診察所見の見方・その他（よくある所見）",
+    "url": "https://www.hc.u-tokyo.ac.jp/checkupresult/explanation/pe/",
+    "checkedAt": "2026-11-24"
+  },
+  "dyspnea": {
+    "title": "救急外来で出くわす症候別疾患：呼吸困難",
+    "publisher": "九州大学附属図書館",
+    "section": "気管支喘息・心不全",
+    "url": "https://guides.lib.kyushu-u.ac.jp/c.php?g=774989&p=5559082",
+    "checkedAt": "2026-11-24"
+  },
+  "capillary": {
+    "title": "2026年度シラバス",
+    "publisher": "人間環境大学",
+    "section": "循環器系・毛細血管とリンパ（細目④・⑤）",
+    "url": "https://irweb.kawahara.ac.jp/uhe_syllabus/SyllabusDetail.aspx?jc=BE1101&jn=2026",
+    "checkedAt": "2026-11-24"
+  },
+  "ETH": {
+    "title": "医療倫理",
+    "publisher": "厚生労働省",
+    "section": "3-1 医療倫理・生命倫理の四原則",
+    "url": "https://www.mhlw.go.jp/content/10800000/001381303.pdf#page=2",
+    "checkedAt": "2026-12-10"
+  },
+  "EPI": {
+    "title": "用語集検索（疫学）",
+    "publisher": "食品安全委員会",
+    "section": "有病率・罹患率・相対リスク・寄与リスク",
+    "url": "https://www.fsc.go.jp/yougoshu/kensaku_ekigaku.html",
+    "checkedAt": "2026-12-10"
+  },
+  "LAW": {
+    "title": "あん摩マツサージ指圧師、はり師、きゆう師等に関する法律",
+    "publisher": "厚生労働省",
+    "section": "第2条、第3条の2・3、第9条の2",
+    "url": "https://www.mhlw.go.jp/web/t_doc?dataId=80138000",
+    "checkedAt": "2026-12-10"
+  },
+  "ICF": {
+    "title": "国際生活機能分類　ICFの概念モデル",
+    "publisher": "厚生労働省",
+    "section": "PDF p.6 生活機能と背景因子",
+    "url": "https://www.mhlw.go.jp/content/10802000/001237306.pdf#page=6",
+    "checkedAt": "2026-12-10"
+  },
+  "FOUR": {
+    "title": "四診法",
+    "publisher": "明治国際医療大学",
+    "section": "望診・聞診・問診・切診",
+    "url": "https://www.meiji-u.ac.jp/secretar/curr/kamoku/sannkou1.htm",
+    "checkedAt": "2026-12-10"
+  },
+  "POINT": {
+    "title": "Supplementary Table S1: Acupoints location",
+    "publisher": "Stroke and Vascular Neurology（BMJ）",
+    "section": "Table S1、LI4・PC6・ST36・SP6",
+    "url": "https://svn.bmj.com/content/svnbmj/9/3/306/DC1/embed/inline-supplementary-material-1.pdf#page=2",
+    "checkedAt": "2026-12-10"
+  },
+  "NEEDLE": {
+    "title": "単回使用ごうしん（毫鍼）規格案",
+    "publisher": "e-Govパブリック・コメント掲載資料",
+    "section": "用語及び定義、毫鍼各部の名称を示す図",
+    "url": "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000144427#page=4",
+    "checkedAt": "2026-12-10"
+  },
+  "MOXA": {
+    "title": "鍼灸の基礎知識",
+    "publisher": "日本鍼灸師会",
+    "section": "「鍼施術について」「灸施術について」",
+    "url": "https://www.harikyu.or.jp/acupuncture/acupuncture-02/",
+    "checkedAt": "2026-12-10"
+  },
+  "SOAP": {
+    "title": "POSの基本",
+    "publisher": "岐阜薬科大学",
+    "section": "SOAPの構成と記載内容",
+    "url": "https://www.gifu-pu.ac.jp/lab/byouin/pos/POS-p2.html",
+    "checkedAt": "2026-12-10"
+  },
+  "PD": {
+    "title": "パーキンソン病について",
+    "publisher": "慶應義塾大学病院パーキンソン病センター",
+    "section": "病気の特徴と代表的な運動症状",
+    "url": "https://pd-center.hosp.keio.ac.jp/perkinson/",
+    "checkedAt": "2026-12-10"
+  },
+  "EYE": {
+    "title": "白内障と手術",
+    "publisher": "日本眼科医会",
+    "section": "目の働き、白内障とは",
+    "url": "https://www.gankaikai.or.jp/health/24/index.html",
+    "checkedAt": "2026-12-10"
+  }
+}
