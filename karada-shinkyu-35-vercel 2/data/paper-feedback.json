@@ -1,0 +1,678 @@
+{
+  "sources": {
+    "32": {
+      "title": "3.2 The Cytoplasm and Cellular Organelles",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/cytoplasm-and-cellular-organelles/"
+    },
+    "33": {
+      "title": "3.3 The Nucleus and DNA Replication",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/nucleus-and-dna-replication/"
+    },
+    "34": {
+      "title": "3.4 Protein Synthesis",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/protein-synthesis/"
+    },
+    "35": {
+      "title": "Cell Growth and Division",
+      "url": "https://pressbooks-dev.oer.hawaii.edu/anatomyandphysiology/chapter/cell-growth-and-division/"
+    },
+    "38": {
+      "title": "Types of Tissues",
+      "url": "https://pressbooks-dev.oer.hawaii.edu/anatomyandphysiology/chapter/types-of-tissues/"
+    },
+    "39": {
+      "title": "4.2 Epithelial Tissue",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/epithelial-tissue/"
+    },
+    "41": {
+      "title": "4.4 Muscle Tissue",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/muscle-tissue/"
+    },
+    "46": {
+      "title": "5.2 Accessory Structures of the Skin",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/accessory-structures-skin/"
+    },
+    "59": {
+      "title": "7.2 The Skull",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/skull/"
+    },
+    "60": {
+      "title": "7.3 The Vertebral Column",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/vertebral-column/"
+    },
+    "61": {
+      "title": "7.4 The Thoracic Cage",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/thoracic-cage/"
+    },
+    "65": {
+      "title": "8.2 Bones of the Upper Limb",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/bones-upper-limb/"
+    },
+    "66": {
+      "title": "8.3 The Pelvic Girdle and Pelvis",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/pelvic-girdle-pelvis/"
+    },
+    "67": {
+      "title": "8.4 Bones of the Lower Limb",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/bones-lower-limb/"
+    },
+    "79": {
+      "title": "Skeletal Muscle",
+      "url": "https://pressbooks-dev.oer.hawaii.edu/anatomyandphysiology/chapter/skeletal-muscle/"
+    },
+    "80": {
+      "title": "10.3 Muscle Fiber Excitation, Contraction, and Relaxation",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/muscle-fiber-excitation/"
+    },
+    "90": {
+      "title": "11.4 Axial Muscles of the Head, Neck, and Back",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/axial-muscles-head-neck-back/"
+    },
+    "91": {
+      "title": "11.5 Axial Muscles of the Abdominal Wall and Thorax",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/axial-muscles-abdominal-wall-thorax/"
+    },
+    "92": {
+      "title": "11.6 Muscles of the Pectoral Girdle and Upper Limbs",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/muscles-pectoral-girdle-upper-limbs/"
+    },
+    "93": {
+      "title": "11.7 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/appendicular-muscles-pelvic-girdle-lower-limbs/"
+    },
+    "103": {
+      "title": "13.3 Spinal and Cranial Nerves",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/spinal-cranial-nerves/"
+    },
+    "104": {
+      "title": "13.4 Ventral Horn Output and Reflexes",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/ventral-horn-output-reflexes/"
+    },
+    "108": {
+      "title": "14.3 The Brain",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/brain-spinal-cord/"
+    },
+    "110": {
+      "title": "14.5 Sensory and Motor Pathways",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/sensory-motor-pathways/"
+    },
+    "114": {
+      "title": "Sensory Perception",
+      "url": "https://pressbooks-dev.oer.hawaii.edu/anatomyandphysiology/chapter/sensory-perception/"
+    },
+    "116": {
+      "title": "15.3 Hearing",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/hearing/"
+    },
+    "118": {
+      "title": "15.5 Vision",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/vision/"
+    },
+    "120": {
+      "title": "Divisions of the Autonomic Nervous System",
+      "url": "https://pressbooks-dev.oer.hawaii.edu/anatomyandphysiology/chapter/divisions-of-the-autonomic-nervous-system/"
+    },
+    "127": {
+      "title": "17.3 The Pituitary Gland and Hypothalamus",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/pituitary-gland-hypothalamus/"
+    },
+    "128": {
+      "title": "17.4 The Thyroid Gland",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/thyroid-gland/"
+    },
+    "130": {
+      "title": "17.6 The Adrenal Glands",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/adrenal-glands/"
+    },
+    "133": {
+      "title": "17.9 The Pancreas",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/pancreas/"
+    },
+    "137": {
+      "title": "18.1 Functions of Blood",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/functions-of-blood/"
+    },
+    "144": {
+      "title": "Heart Anatomy",
+      "url": "https://pressbooks-dev.oer.hawaii.edu/anatomyandphysiology/chapter/heart-anatomy/"
+    },
+    "145": {
+      "title": "19.2 Cardiac Muscle and Electrical Activity",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/cardiac-muscle-electrical-activity/"
+    },
+    "146": {
+      "title": "19.3 Cardiac Cycle",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/cardiac-cycle/"
+    },
+    "150": {
+      "title": "20 1 structure and function of blood vessels",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels"
+    },
+    "154": {
+      "title": "20.5 Circulatory Pathways",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/circulatory-pathways/"
+    },
+    "158": {
+      "title": "21 2 barrier defenses and the innate immune response",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response"
+    },
+    "160": {
+      "title": "21 4 the adaptive immune response b lymphocytes and antibodies",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-4-the-adaptive-immune-response-b-lymphocytes-and-antibodies"
+    },
+    "165": {
+      "title": "22 1 organs and structures of the respiratory system",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system"
+    },
+    "166": {
+      "title": "22 2 the lungs",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs"
+    },
+    "167": {
+      "title": "22.3 The Process of Breathing",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/process-of-breathing/"
+    },
+    "169": {
+      "title": "22 5 transport of gases",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases"
+    },
+    "175": {
+      "title": "23.3 The Mouth, Pharynx, and Esophagus",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/mouth-pharynx-esophagus/"
+    },
+    "176": {
+      "title": "23.4 The Stomach",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/stomach/"
+    },
+    "177": {
+      "title": "23 6 accessory organs in digestion the liver pancreas and gallbladder",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+    },
+    "178": {
+      "title": "23.6 The Small and Large Intestines",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/small-and-large-intestines/"
+    },
+    "179": {
+      "title": "23 7 chemical digestion and absorption a closer look",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look"
+    },
+    "185": {
+      "title": "24.5 Metabolic States of the Body",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/metabolic-states-body/"
+    },
+    "186": {
+      "title": "24.6 Energy and Heat Balance",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/energy-heat-balance/"
+    },
+    "187": {
+      "title": "24.7 Nutrition and Diet",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/nutrition-diet/"
+    },
+    "190": {
+      "title": "25.2 Microscopic Anatomy of the Kidney: Anatomy of the Nephron",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/microscopic-anatomy-nephron/"
+    },
+    "192": {
+      "title": "25.4 Physiology of Urine Formation: Glomerular Filtration",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/urine-formation-glomerular-filtration/"
+    },
+    "195": {
+      "title": "25.7 Physiology of Urine Formation: Regulation of Fluid Volume and Composition",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/urine-formation-regulation-fluid-volume/"
+    },
+    "202": {
+      "title": "26 4 acid base balance",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/26-4-acid-base-balance"
+    },
+    "205": {
+      "title": "27.1 Anatomy of Sexual Systems",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/anatomy-sexual-systems/"
+    },
+    "207": {
+      "title": "27.3 Physiology of the Female Sexual System",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/physiology-female-sexual-system/"
+    },
+    "208": {
+      "title": "27.4 Physiology of the Male Sexual System",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/physiology-male-sexual-system/"
+    },
+    "212": {
+      "title": "28.2 Embryonic Development",
+      "url": "https://open.oregonstate.education/anatomy2e/chapter/embryonic-development/"
+    }
+  },
+  "items": {
+    "29-15": {
+      "source": "65",
+      "reason": "上腕骨の肘に近い端には、外側に上腕骨小頭、内側に上腕骨滑車があります。小頭は橈骨頭と、滑車は尺骨と関節を作ります。"
+    },
+    "29-16": {
+      "source": "103",
+      "reason": "縫工筋は大腿の前面を斜めに走り、大腿神経に支配されます。薄筋は内転筋群に属し、閉鎖神経に支配されます。"
+    },
+    "29-17": {
+      "source": "90",
+      "reason": "鎖骨のすぐ上で胸鎖乳突筋の後縁をたどると、その後方に大鎖骨上窩があります。そのため、胸鎖乳突筋がこのくぼみの前縁を作ります。"
+    },
+    "29-18": {
+      "source": "145",
+      "reason": "洞房結節は上大静脈が右心房に入る付近にあります。ここで生じる電気信号が心房に広がり、心拍が始まります。"
+    },
+    "29-19": {
+      "source": "166",
+      "reason": "肺門は気管支や血管が肺に出入りする場所です。気管支動脈はここを通りますが、気管は左右の主気管支に分かれてから肺に入ります。"
+    },
+    "29-20": {
+      "source": "212",
+      "reason": "胎児の消化管の内側を覆う上皮は主に内胚葉から生じます。小腸の上皮もその一つです。"
+    },
+    "29-21": {
+      "source": "190",
+      "reason": "足細胞は糸球体の毛細血管を外から包みます。細い突起の間にできる隙間も、血液を濾過する構造の一部です。"
+    },
+    "29-22": {
+      "source": "108",
+      "reason": "小脳の左右の半球の間にある細長い中央部が小脳虫部です。大脳の左右を結ぶ脳梁とは位置が異なります。"
+    },
+    "29-23": {
+      "source": "120",
+      "reason": "瞳孔を小さくする信号は動眼神経の副交感神経線維を通ります。視神経が担うのは、光を受けた情報を脳へ伝える経路です。"
+    },
+    "29-24": {
+      "source": "32",
+      "reason": "リソソームには、細胞に取り込んだ物質や古くなった細胞小器官を分解する酵素があります。ATPを主に作る場所はミトコンドリアです。"
+    },
+    "29-25": {
+      "source": "176",
+      "reason": "食物が胃に届く前でも、口の中の刺激で迷走神経が働き、胃液の分泌が促されます。これが胃液分泌の頭相です。"
+    },
+    "29-26": {
+      "source": "187",
+      "reason": "ビタミンCはコラーゲンの合成に必要です。不足すると血管を支える結合組織が弱くなり、歯肉などから出血しやすくなります。"
+    },
+    "29-27": {
+      "source": "130",
+      "reason": "副腎皮質で作られるコルチゾールの材料はコレステロールです。同じ副腎でも、髄質が作るアドレナリンの材料はアミノ酸です。"
+    },
+    "29-28": {
+      "source": "207",
+      "reason": "排卵前には卵胞から分泌されるエストロゲンが子宮内膜を増殖させます。排卵後には主にプロゲステロンが内膜を着床に適した状態に整えます。"
+    },
+    "29-29": {
+      "source": "120",
+      "reason": "心臓のβ₁受容体が刺激されると、洞房結節の興奮の頻度が上がり、心拍数が増えます。気管支の平滑筋を緩めるのは主にβ₂受容体です。"
+    },
+    "29-30": {
+      "source": "80",
+      "reason": "この設問で選ぶのは誤った記述です。筋収縮ではアクチンとミオシンが滑り合って筋節が短くなります。アクチンフィラメント自体の長さは変わりません。"
+    },
+    "29-31": {
+      "source": "116",
+      "reason": "コルチ器は内耳の蝸牛にあります。音で基底膜が振動すると有毛細胞が刺激を受け、その振動が電気信号に変わります。"
+    },
+    "29-32": {
+      "source": "160",
+      "reason": "IgAは唾液や腸液などに含まれ、粘膜の表面で病原体の付着を防ぎます。抗体は、どこで働くかに注目すると区別しやすくなります。"
+    },
+    "30-15": {
+      "source": "60",
+      "reason": "頸椎の左右の横突起には横突孔があります。脊柱管を作る中央の椎孔と、横突起の中にある横突孔を区別しましょう。"
+    },
+    "30-16": {
+      "source": "91",
+      "reason": "横隔膜を収縮させる運動神経は横隔神経です。頸髄から出たこの神経が胸郭を下り、呼吸のたびに横隔膜へ信号を送ります。"
+    },
+    "30-17": {
+      "source": "92",
+      "reason": "腕橈骨筋は肘関節をまたいで上腕骨から橈骨に付くため、収縮すると肘が曲がります。特に親指を上に向けた姿勢で働きます。"
+    },
+    "30-18": {
+      "source": "154",
+      "reason": "顎動脈は外頸動脈の終枝で、顔の深部に血液を送ります。眼動脈は内頸動脈から分かれます。"
+    },
+    "30-19": {
+      "source": "154",
+      "reason": "大伏在静脈は下肢の内側を上行し、大腿静脈に合流します。ふくらはぎの後面を上行する小伏在静脈とは走行が異なります。"
+    },
+    "30-20": {
+      "source": "175",
+      "reason": "食道は頸部から胸部に入り、気管の後方を通り、横隔膜を貫いて胃に続きます。このため、胸部では左右の肺に挟まれた縦隔を通ります。"
+    },
+    "30-21": {
+      "source": "177",
+      "reason": "膵液は膵管を通って十二指腸に流れ込みます。膵島が作るインスリンなどのホルモンは血液中へ放出されます。"
+    },
+    "30-22": {
+      "source": "110",
+      "reason": "痛みを伝える感覚神経は脊髄後角に入り、次の神経細胞に信号を渡します。筋を動かす運動神経細胞が集まるのは前角です。"
+    },
+    "30-23": {
+      "source": "46",
+      "reason": "乳腺は皮膚の上皮に由来し、乳汁を乳管から体外へ分泌する腺です。このため、汗腺などと同じく皮膚の付属器に含まれます。"
+    },
+    "30-24": {
+      "source": "33",
+      "reason": "この設問で選ぶのは誤った記述です。DNAを構成する塩基にはアデニン、チミン、グアニン、シトシンの4種類があります。"
+    },
+    "30-25": {
+      "source": "150",
+      "reason": "四肢の静脈では、周囲の骨格筋が収縮すると静脈内の血液が押し出されます。静脈弁が逆流を防ぐため、血液は心臓へ向かいます。"
+    },
+    "30-26": {
+      "source": "175",
+      "reason": "唾液に含まれるアミラーゼはデンプンの消化を口の中で始めます。酵素を区別するときは、分泌される場所と分解する物質を組にします。"
+    },
+    "30-27": {
+      "source": "186",
+      "reason": "視床下部は血液の温度や皮膚からの信号を受け、体温を調節します。体温が上がれば発汗などを促し、熱を逃がします。"
+    },
+    "30-28": {
+      "source": "130",
+      "reason": "副腎皮質から分泌される糖質コルチコイドは、免疫細胞の働きや炎症反応を抑えます。代表例がコルチゾールです。"
+    },
+    "30-29": {
+      "source": "104",
+      "reason": "立った姿勢を保つには、足や関節からの感覚を使って筋の張力を絶えず調節します。加齢でこの調節が低下すると、立位での身体の揺れが大きくなります。"
+    },
+    "30-30": {
+      "source": "108",
+      "reason": "覚醒した人が安静にして目を閉じると、後頭部を中心にα波が現れやすくなります。眼を開けて視覚情報が入ると、α波は弱くなります。"
+    },
+    "30-31": {
+      "source": "80",
+      "reason": "ミオシン頭部はATPを使い、アクチンとの結合と解離を繰り返します。この繰り返しでフィラメントが滑り、筋が力を発揮します。"
+    },
+    "30-32": {
+      "source": "118",
+      "reason": "近くを見るときは毛様体筋が収縮し、水晶体を引く線維が緩みます。水晶体は自身の弾性で厚くなり、光を強く屈折させます。"
+    },
+    "31-15": {
+      "source": "35",
+      "reason": "細胞分裂では、核膜がいったん崩れ、複製された染色体が両側に分かれます。その後、分かれた染色体の周囲に核膜が再びできます。"
+    },
+    "31-16": {
+      "source": "61",
+      "reason": "胸骨柄と胸骨体の境にある段差が胸骨角です。ここに第2肋軟骨が付くので、体表から肋骨の位置を数える目印になります。"
+    },
+    "31-17": {
+      "source": "91",
+      "reason": "肛門挙筋は骨盤の底に広がり、骨盤内の臓器を下から支えます。腹壁の筋を選ぶ前に、筋がどの場所を支えるか確認しましょう。"
+    },
+    "31-18": {
+      "source": "93",
+      "reason": "後脛骨筋の腱は内果の後ろを通って足の内側に向かいます。長腓骨筋と短腓骨筋の腱が回り込むのは外果の後ろです。"
+    },
+    "31-19": {
+      "source": "154",
+      "reason": "奇静脈は胸壁などから静脈血を集め、上大静脈に注ぎます。そこから血液は右心房へ戻ります。"
+    },
+    "31-20": {
+      "source": "165",
+      "reason": "鼻中隔の前方には、細い血管が粘膜の浅い所に集まるキーゼルバッハ部位があります。ここは鼻出血が起こりやすい場所です。"
+    },
+    "31-21": {
+      "source": "176",
+      "reason": "幽門括約筋は胃の出口を取り巻く平滑筋です。出口の開き具合を変え、胃の内容物が十二指腸に進む量を調節します。"
+    },
+    "31-22": {
+      "source": "120",
+      "reason": "耳下腺の唾液分泌を促す副交感神経線維は、舌咽神経から耳神経節を経由します。顎下腺と舌下腺への経路には顔面神経が関わります。"
+    },
+    "31-23": {
+      "source": "118",
+      "reason": "眼房水は毛様体で作られ、瞳孔を通って前眼房に入ります。主な流出路では隅角から強膜静脈洞を経て静脈へ戻ります。"
+    },
+    "31-24": {
+      "source": "145",
+      "reason": "心房からの興奮は房室結節で少し遅れた後、房室束、左右の脚へと進みます。この順序で心房に続いて心室が収縮します。"
+    },
+    "31-25": {
+      "source": "179",
+      "reason": "食物中の中性脂肪は消化され、主に脂肪酸とモノグリセリドになります。これらが小腸の吸収上皮細胞に取り込まれます。"
+    },
+    "31-26": {
+      "source": "128",
+      "reason": "サイロキシンは、甲状腺の濾胞を作る細胞から分泌されます。ホルモンの名称と分泌器官の組合せを確認する問題です。"
+    },
+    "31-27": {
+      "source": "130",
+      "reason": "コルチゾールは、副腎皮質でコレステロールから合成されるステロイドホルモンです。ペプチドホルモンのようにアミノ酸の鎖を直接つないで作るものとは材料が異なります。"
+    },
+    "31-28": {
+      "source": "192",
+      "reason": "糸球体では毛細血管内の血圧が水と小さな溶質をボーマン囊側へ押し出します。他の条件が同じなら、この圧が高いほど濾過量は増えます。"
+    },
+    "31-29": {
+      "source": "104",
+      "reason": "膝蓋腱をたたくと大腿四頭筋が一瞬伸び、筋紡錘が刺激されます。脊髄を介して同じ筋が収縮し、膝が伸びます。"
+    },
+    "31-30": {
+      "source": "79",
+      "reason": "骨格筋の細いフィラメントの主成分はアクチンです。太いフィラメントを構成するミオシンと滑り合うことで筋節が短くなります。"
+    },
+    "31-31": {
+      "source": "158",
+      "reason": "好中球は病原体を細胞内に取り込み、分解する貪食作用を持ちます。抗体を分泌する形質細胞とは、感染に対する働き方が異なります。"
+    },
+    "31-32": {
+      "source": "130",
+      "reason": "日中に活動し夜に眠る人では、コルチゾールの分泌には日内変動があり、通常は早朝に高くなります。分泌量が一日中一定というわけではありません。"
+    },
+    "32-15": {
+      "source": "60",
+      "reason": "黄色靱帯は上下に隣り合う椎弓板を結び、脊柱管の後壁の一部を作ります。椎体の後面を縦に走る後縦靱帯とは位置が異なります。"
+    },
+    "32-16": {
+      "source": "66",
+      "reason": "仙骨の前上縁で前方へ張り出した部分が岬角です。骨盤入口の後方の境界を作ります。"
+    },
+    "32-17": {
+      "source": "92",
+      "reason": "橈側手根屈筋は前腕前面の筋で、上腕骨内側上顆から起こります。外側上顆には手関節や指を伸ばす筋が多く付着します。"
+    },
+    "32-18": {
+      "source": "144",
+      "reason": "心筋を流れた静脈血の多くは、心臓の後面にある冠状静脈洞に集まり、右心房に注ぎます。冠状動脈は心筋へ血液を送る側です。"
+    },
+    "32-19": {
+      "source": "175",
+      "reason": "耳下腺管は頬を通って、第2上顎大臼歯に向かい合う頬粘膜に開きます。ここは頬と歯列の間にある口腔前庭です。"
+    },
+    "32-20": {
+      "source": "178",
+      "reason": "結腸の外面には、脂肪を含む小さな突起である腹膜垂があります。上行結腸にも見られ、小腸との見分けに役立ちます。"
+    },
+    "32-21": {
+      "source": "108",
+      "reason": "小脳テントは硬膜が内側へ張り出した構造で、大脳の後頭葉と小脳の間を隔てます。左右の大脳半球の間に入るのは大脳鎌です。"
+    },
+    "32-22": {
+      "source": "103",
+      "reason": "胸背神経は腕神経叢の後神経束から分かれ、広背筋に分布します。神経束の名称は腋窩動脈に対する位置を表します。"
+    },
+    "32-23": {
+      "source": "114",
+      "reason": "舌からの味覚の信号は、顔面神経や舌咽神経を通って延髄の孤束核に入ります。舌の触覚や痛覚とは経路が異なります。"
+    },
+    "32-24": {
+      "source": "34",
+      "reason": "タンパク質を作るとき、mRNAがDNAの情報を伝え、tRNAがアミノ酸を運びます。このようにRNAは遺伝情報をタンパク質に変える過程で働きます。"
+    },
+    "32-25": {
+      "source": "137",
+      "reason": "蒸留水は赤血球の内部より溶質の濃度が低いため、水が赤血球の中に入ります。赤血球は膨らみ、膜が破れると溶血します。"
+    },
+    "32-26": {
+      "source": "202",
+      "reason": "血液のpHが下がると換気が促されます。呼吸で二酸化炭素を多く排出することが、pHを元に戻す方向に働きます。"
+    },
+    "32-27": {
+      "source": "186",
+      "reason": "皮膚の血管が広がると温かい血液が体表へ多く流れます。その結果、周囲が皮膚より涼しい条件では体外へ熱を逃がしやすくなります。"
+    },
+    "32-28": {
+      "source": "127",
+      "reason": "プロラクチンは乳腺で乳汁を作る働きを促します。すでに作られた乳汁を押し出すときに働くのはオキシトシンです。"
+    },
+    "32-29": {
+      "source": "120",
+      "reason": "副交感神経は直腸の壁を収縮させ、便を送り出す働きを促します。発汗を促す神経は交感神経です。"
+    },
+    "32-30": {
+      "source": "80",
+      "reason": "筋小胞体から放出されたカルシウムがトロポニンに結合すると、アクチン上の結合部位が現れます。そこにミオシン頭部が結合して力を発揮します。"
+    },
+    "32-31": {
+      "source": "104",
+      "reason": "痛い物から手足を引っ込める屈曲反射は、脊髄の介在ニューロンを経て屈筋を収縮させます。反射を成立させる中枢は脊髄です。"
+    },
+    "32-32": {
+      "source": "110",
+      "reason": "眼からの視覚情報は視床の外側膝状体を経て大脳の視覚野に向かいます。名称が似ている内側膝状体は聴覚の中継点です。"
+    },
+    "33-15": {
+      "source": "41",
+      "reason": "心筋細胞の介在板にはギャップ結合があります。ここをイオンが通るため、隣の心筋細胞にも興奮が伝わります。"
+    },
+    "33-16": {
+      "source": "67",
+      "reason": "小転子は大腿骨の上端付近で、後内側へ突出します。大腿骨の骨幹後面を縦に走る隆起は粗線です。"
+    },
+    "33-17": {
+      "source": "59",
+      "reason": "新生児の前頭骨は左右に分かれ、正中で前頭縫合を形成しています。成長に伴って通常は癒合します。"
+    },
+    "33-18": {
+      "source": "205",
+      "reason": "卵巣提索は卵巣を骨盤の側壁につなぎ、卵巣の血管が通る道になります。卵巣と子宮をつなぐのは固有卵巣索です。"
+    },
+    "33-19": {
+      "source": "103",
+      "reason": "腕神経叢を作る神経は頸部で前斜角筋と中斜角筋の間を通り、上肢へ向かいます。神経の通り道を筋の位置と結び付けましょう。"
+    },
+    "33-20": {
+      "source": "144",
+      "reason": "肺動脈弁は右心室の出口にあり、大動脈弁より前方に位置します。右心室から出た血液はこの弁を通って肺動脈幹に入ります。"
+    },
+    "33-21": {
+      "source": "128",
+      "reason": "甲状腺では濾胞上皮が球状に並び、内側にコロイドを蓄えます。内分泌細胞が島状に集まる膵島とは構造が異なります。"
+    },
+    "33-22": {
+      "source": "108",
+      "reason": "脳梁は左右の大脳半球を結び、両側の間で情報を伝える交連線維の集まりです。同じ半球の中で領域を結ぶ線維とは区別します。"
+    },
+    "33-23": {
+      "source": "120",
+      "reason": "白交通枝を通るのは主に有髄の交感神経節前線維です。交感神経幹から脊髄神経へ戻る節後線維は、無髄で灰白交通枝を通ります。"
+    },
+    "33-24": {
+      "source": "137",
+      "reason": "アルブミンは血漿中に多く、毛細血管内に水を引き留める膠質浸透圧を生みます。減少すると水が組織にたまりやすくなります。"
+    },
+    "33-25": {
+      "source": "154",
+      "reason": "肺動脈は右心室から肺へ向かう血管なので、酸素の少ない静脈血を運びます。動脈・静脈の区別は、心臓を出るか戻るかで決まります。"
+    },
+    "33-26": {
+      "source": "169",
+      "reason": "酸素飽和度は、ヘモグロビンが酸素を結合できる部位のうち、実際に酸素が結合した割合です。健康な成人では海面付近の安静時に約97％が目安です。"
+    },
+    "33-27": {
+      "source": "178",
+      "reason": "大腸には多くの腸内細菌が生息し、消化されずに届いた物質の一部を利用します。栄養素の消化吸収の大部分は小腸で行われます。"
+    },
+    "33-28": {
+      "source": "202",
+      "reason": "正常な動脈血のpHは約7.4で、わずかにアルカリ性です。緩衝系、呼吸、腎臓の働きで狭い範囲に保たれます。"
+    },
+    "33-29": {
+      "source": "133",
+      "reason": "血糖値が上がると膵臓からインスリンが分泌され、筋や脂肪組織が血液中のブドウ糖を取り込みやすくなります。その結果、血糖値が下がります。"
+    },
+    "33-30": {
+      "source": "38",
+      "reason": "多くの成熟した神経細胞は分裂による入れ替わりが少なく、長く生きます。赤血球や消化管上皮は一定の周期で新しい細胞に置き換わります。"
+    },
+    "33-31": {
+      "source": "110",
+      "reason": "皮膚や関節から届く感覚を受け取る一次体性感覚野は、中心溝の後ろの中心後回にあります。中心前回にあるのは一次運動野です。"
+    },
+    "33-32": {
+      "source": "104",
+      "reason": "アキレス腱をたたくと下腿三頭筋が伸び、筋紡錘からの信号がⅠa線維で脊髄へ入ります。筋へ戻る信号はα運動ニューロンが伝えます。"
+    },
+    "34-15": {
+      "source": "103",
+      "reason": "橈骨神経は上腕骨の骨幹後面を通ります。上腕骨内側上顆の後ろを通る尺骨神経と、骨のどこを走るかで区別できます。"
+    },
+    "34-16": {
+      "source": "91",
+      "reason": "鼠径靱帯は外腹斜筋の腱膜の下縁が厚くなった部分です。上前腸骨棘から恥骨結節まで伸びます。"
+    },
+    "34-17": {
+      "source": "154",
+      "reason": "大腿動脈は大腿の内転筋管を通ります。その先で内転筋腱裂孔を抜けて膝の後面に出ると、膝窩動脈と呼ばれます。"
+    },
+    "34-18": {
+      "source": "208",
+      "reason": "精細管の間にあるライディッヒ細胞がテストステロンを分泌します。精細管の中で精子になる細胞を支えるのはセルトリ細胞です。"
+    },
+    "34-19": {
+      "source": "133",
+      "reason": "膵島のβ細胞はインスリンを分泌し、血糖値を下げます。同じ膵島でもα細胞はグルカゴンを分泌し、血糖値を上げる方向に働きます。"
+    },
+    "34-20": {
+      "source": "118",
+      "reason": "視交叉で反対側へ渡るのは網膜の鼻側から来た線維です。この交叉によって、両眼の左視野の情報は右の大脳半球へ届きます。"
+    },
+    "34-21": {
+      "source": "103",
+      "reason": "陰部神経は仙骨神経叢から出て会陰へ向かい、外尿道括約筋などを支配します。閉鎖神経の起始は腰神経叢です。"
+    },
+    "34-22": {
+      "source": "120",
+      "reason": "涙腺へ向かう副交感神経の節前線維は顔面神経に由来し、翼口蓋神経節で節後線維に交代します。瞳孔の調節に関わる毛様体神経節とは行き先が異なります。"
+    },
+    "34-23": {
+      "source": "39",
+      "reason": "密着結合は隣り合う上皮細胞の隙間を封じ、物質が細胞の間を通るのを制限します。細胞間でイオンなどを通すのはギャップ結合です。"
+    },
+    "34-24": {
+      "source": "177",
+      "reason": "血漿タンパク質のアルブミンは肝細胞で合成され、血液中へ放出されます。血管内に水を引き留める働きがあります。"
+    },
+    "34-25": {
+      "source": "146",
+      "reason": "左心室は収縮して大動脈に血液を送り出すため、高い圧が生じます。全身から右心房に血液が戻る直前の上大静脈の圧は低く保たれています。"
+    },
+    "34-26": {
+      "source": "167",
+      "reason": "肺活量は、最大限に吸い込んだ後に吐き出せる空気の量です。一回換気量、予備吸気量、予備呼気量を足した量で、吐き切っても肺に残る残気量は含みません。"
+    },
+    "34-27": {
+      "source": "185",
+      "reason": "肝臓は食後に取り込んだブドウ糖をグリコーゲンとして蓄えます。空腹時にはこれを分解して血中にブドウ糖を送り出します。"
+    },
+    "34-28": {
+      "source": "195",
+      "reason": "尿素はタンパク質の代謝で生じ、腎臓から尿中へ排出されます。水が尿細管で再吸収されるため、通常、最終尿の尿素濃度は血漿より高くなります。"
+    },
+    "34-29": {
+      "source": "195",
+      "reason": "バソプレシンは集合管で水を通す水チャネルを増やします。水が血液側へ戻りやすくなり、尿量は減少します。"
+    },
+    "34-30": {
+      "source": "207",
+      "reason": "卵胞期には発育中の卵胞からエストロゲンが分泌され、月経後の子宮内膜が再び厚くなります。排卵後には黄体からのプロゲステロンが増えます。"
+    },
+    "34-31": {
+      "source": "108",
+      "reason": "レム睡眠中は急速眼球運動が現れます。眼球は動いていても、手足などの骨格筋の緊張は通常大きく低下します。"
+    },
+    "34-32": {
+      "source": "79",
+      "reason": "1個のα運動ニューロンと、それが支配するすべての錘外筋線維を合わせて運動単位と呼びます。筋紡錘内の錘内筋線維にはγ運動ニューロンが分布します。"
+    }
+  }
+}

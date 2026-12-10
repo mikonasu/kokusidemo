@@ -1,0 +1,17 @@
+{
+  "target": "第35回（2027年2月）",
+  "checkedAt": "2026-11-20",
+  "newEdition": {"edition":"2026年版・確定版（序文2026年2月）","url":"https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf","status":"全文取得・対象4科目本文確認済み"},
+  "oldEdition": {"edition":"2020年版・2020年2月21日初版1刷","status":"公式告知・正誤表の所在確認。確定版本文は未取得","legacyUrl":"https://ahaki.or.jp/examination/guide.html","legacyResult":"404 Not Found","errata":["https://ahaki.or.jp/wordpress/wp-content/uploads/errata_200221_1.pdf","https://ahaki.or.jp/wordpress/wp-content/uploads/errata_200221_2.pdf"]},
+  "confirmedChanges": [
+    {"category":"構成の共通化","subjects":["解剖学","生理学","病理学概論","臨床医学各論"],"description":"専門基礎分野における、あん摩マッサージ指圧師とはり師・きゅう師の出題基準を統一。個別項目の新規追加という意味ではない。","evidence":"2026年版 出題基準検討委員会報告書 II 主な改正事項1／本文II（PDF p.2）","url":"https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=2","oldPage":null},
+    {"category":"略語集の作成","subjects":["全科目"],"description":"欧文略語、日本語訳、英語表記を巻末に収載。対象4科目の新規医学項目としては数えない。","evidence":"2026年版 同報告書 II-6／本文II（PDF p.2）、欧文略語集 本文p.85以降（PDF p.91以降）","url":"https://ahaki.or.jp/wordpress/wp-content/uploads/2026_shikenkijyun.pdf#page=91","oldPage":null}
+  ],
+  "pending": [
+    {"subject":"解剖学","newChapter":"人体の構造と機能 I 解剖学","newPages":"本文pp.2–10／PDF pp.8–16","oldPages":null,"classification":"比較保留","newItems":null,"renamedItems":null,"movedItems":null,"reason":"2020年版確定本文の未取得。新規・名称変更・移動・統合を区別する根拠が不足"},
+    {"subject":"生理学","newChapter":"人体の構造と機能 生理学","newPages":"本文pp.11–15／PDF pp.17–21","oldPages":null,"classification":"比較保留","newItems":null,"renamedItems":null,"movedItems":null,"reason":"2020年版確定本文の未取得。差分を0件とは扱わない"},
+    {"subject":"病理学概論","newChapter":"疾病の成り立ち、予防及び回復の促進 I 病理学概論","newPages":"本文pp.16–20／PDF pp.22–26","oldPages":null,"classification":"比較保留","newItems":null,"renamedItems":null,"movedItems":null,"reason":"2020年版確定本文の未取得。差分を0件とは扱わない"},
+    {"subject":"臨床医学各論","newChapter":"疾病の成り立ち、予防及び回復の促進 III 臨床医学各論","newPages":"本文pp.27–37／PDF pp.33–43","oldPages":null,"classification":"比較保留","newItems":null,"renamedItems":null,"movedItems":null,"reason":"2020年版確定本文の未取得。COVID-19等が2026年版にあることだけでは新規追加と判定できない"}
+  ],
+  "nextAction":"教員が2020年版確定本文（正誤表反映）を提供または公式公開先を特定後、大・中・小項目の旧所在と新所在を対照。移動・名称変更を除いて新規と確定し、学生画面の別枠を更新する。"
+}

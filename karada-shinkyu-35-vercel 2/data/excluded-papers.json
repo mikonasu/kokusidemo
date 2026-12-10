@@ -1,0 +1,84 @@
+[
+ {
+  "round": 30,
+  "number": 57,
+  "period": "am",
+  "pdfPage": 15,
+  "source": "https://ahaki.or.jp/wordpress/wp-content/uploads/mondai_30_harikyu_am.pdf#page=15",
+  "keyUrl": "https://ahaki.or.jp/examination/data/seito_30_hk.html",
+  "stem": "急性骨髄性白血病について正しいのはどれか。",
+  "options": [
+   "末梢血で白血球裂孔がみられる。",
+   "中枢神経障害がみられる。",
+   "小児に多い。",
+   "血液凝固系は保たれる。"
+  ],
+  "officialAnswers": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "round": 31,
+  "number": 136,
+  "period": "pm",
+  "pdfPage": 14,
+  "source": "https://ahaki.or.jp/wordpress/wp-content/uploads/mondai_31_harikyu_pm.pdf#page=14",
+  "keyUrl": "https://ahaki.or.jp/examination/data/seito_31_hk.html",
+  "stem": "次の文で示す症例で最も適切な所見はどれか。",
+  "options": [
+   "失調性歩行がみられる。",
+   "難聴は感音性である。",
+   "グリセロール検査は陰性である。",
+   "特定の頭位でめまい発作が生じる。"
+  ],
+  "caseText": "「40歳の女性。半年前から回転性のめまい発作に苦しむ。耳鳴り、難聴、耳閉塞感が生じる。悪心・嘔吐を伴うこともある。カロリックテスト陰性。」",
+  "officialAnswers": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "round": 32,
+  "number": 157,
+  "period": "pm",
+  "pdfPage": 23,
+  "source": "https://ahaki.or.jp/wordpress/wp-content/uploads/mondai_32_harikyu_pm.pdf#page=23",
+  "keyUrl": "https://ahaki.or.jp/examination/data/seito_32_hk.html",
+  "stem": "気管支拡張剤が作用する受容体はどれか。",
+  "options": [
+   "ニコチン受容体",
+   "ムスカリン受容体",
+   "α受容体",
+   "β受容体"
+  ],
+  "caseText": "「52歳の男性。3週間前に風邪を引き、現在も咳と軽度な息切れが残っている。近医で喘息と言われ気管支拡張剤を処方された。」",
+  "officialAnswers": [
+   2,
+   4
+  ]
+ },
+ {
+  "round": 29,
+  "number": 11,
+  "period": "am",
+  "pdfPage": 5,
+  "source": "https://ahaki.or.jp/wordpress/wp-content/uploads/mondai_29_harikyu_am.pdf#page=5",
+  "keyUrl": "https://ahaki.or.jp/examination/data/seito_29_hk.html",
+  "stem": "あはき法で、はり師名簿、きゅう師名簿の登録事項でないのはどれか。",
+  "options": [
+   "生年月日",
+   "学校または養成施設の卒業年月日",
+   "試験合格の年月日",
+   "登録の消除をした年月日"
+  ],
+  "officialAnswers": [
+   2,
+   3
+  ]
+ }
+]
