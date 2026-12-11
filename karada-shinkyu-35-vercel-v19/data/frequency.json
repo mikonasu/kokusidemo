@@ -1,0 +1,4232 @@
+[
+  {
+    "subject": "生理学",
+    "theme": "反射：反射弓と反射中枢",
+    "roundCount": 3,
+    "questionCount": 3,
+    "references": [
+      "第31回 問29",
+      "第32回 問31",
+      "第33回 問32"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        29
+      ],
+      "32": [
+        31
+      ],
+      "33": [
+        32
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "呼吸器：喘息の病態と所見",
+    "roundCount": 3,
+    "questionCount": 3,
+    "references": [
+      "第31回 問67",
+      "第33回 問55",
+      "第34回 問52"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        67
+      ],
+      "32": [],
+      "33": [
+        55
+      ],
+      "34": [
+        52
+      ]
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "循環障害：うっ血と浮腫の機序",
+    "roundCount": 3,
+    "questionCount": 3,
+    "references": [
+      "第30回 問35",
+      "第33回 問36",
+      "第34回 問35"
+    ],
+    "byRound": {
+      "30": [
+        35
+      ],
+      "31": [],
+      "32": [],
+      "33": [
+        36
+      ],
+      "34": [
+        35
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "神経：アルツハイマー病の症候",
+    "roundCount": 3,
+    "questionCount": 3,
+    "references": [
+      "第31回 問62",
+      "第32回 問50",
+      "第33回 問58"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        62
+      ],
+      "32": [
+        50
+      ],
+      "33": [
+        58
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "血液：鉄欠乏性貧血の所見",
+    "roundCount": 3,
+    "questionCount": 3,
+    "references": [
+      "第31回 問61",
+      "第32回 問56",
+      "第33回 問66"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        61
+      ],
+      "32": [
+        56
+      ],
+      "33": [
+        66
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "呼吸器：COPDの病態",
+    "roundCount": 2,
+    "questionCount": 2,
+    "references": [
+      "第31回 問56",
+      "第33回 問54"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        56
+      ],
+      "32": [],
+      "33": [
+        54
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "循環器：心不全の症状と病態",
+    "roundCount": 2,
+    "questionCount": 2,
+    "references": [
+      "第31回 問59",
+      "第32回 問61"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        59
+      ],
+      "32": [
+        61
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "循環障害：梗塞と壊死",
+    "roundCount": 2,
+    "questionCount": 2,
+    "references": [
+      "第31回 問34",
+      "第34回 問34"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        34
+      ],
+      "32": [],
+      "33": [],
+      "34": [
+        34
+      ]
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "心臓：内部構造と血管",
+    "roundCount": 2,
+    "questionCount": 2,
+    "references": [
+      "第32回 問18",
+      "第33回 問20"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        18
+      ],
+      "33": [
+        20
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "感染：肝炎の感染経路",
+    "roundCount": 2,
+    "questionCount": 2,
+    "references": [
+      "第30回 問70",
+      "第32回 問66"
+    ],
+    "byRound": {
+      "30": [
+        70
+      ],
+      "31": [],
+      "32": [
+        66
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "感染：肺結核",
+    "roundCount": 2,
+    "questionCount": 2,
+    "references": [
+      "第31回 問55",
+      "第32回 問55"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        55
+      ],
+      "32": [
+        55
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "感染：食品と細菌",
+    "roundCount": 2,
+    "questionCount": 2,
+    "references": [
+      "第31回 問54",
+      "第33回 問49"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        54
+      ],
+      "32": [],
+      "33": [
+        49
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "泌尿器：前立腺肥大の症状",
+    "roundCount": 2,
+    "questionCount": 2,
+    "references": [
+      "第33回 問65",
+      "第34回 問65"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        65
+      ],
+      "34": [
+        65
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "消化器：胃食道逆流症",
+    "roundCount": 2,
+    "questionCount": 2,
+    "references": [
+      "第32回 問65",
+      "第33回 問57"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        65
+      ],
+      "33": [
+        57
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "炎症：線維素性炎",
+    "roundCount": 2,
+    "questionCount": 2,
+    "references": [
+      "第30回 問36",
+      "第32回 問36"
+    ],
+    "byRound": {
+      "30": [
+        36
+      ],
+      "31": [],
+      "32": [
+        36
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "皮膚：アトピー性皮膚炎",
+    "roundCount": 2,
+    "questionCount": 2,
+    "references": [
+      "第31回 問49",
+      "第33回 問52"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        49
+      ],
+      "32": [],
+      "33": [
+        52
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "眼：緑内障",
+    "roundCount": 2,
+    "questionCount": 2,
+    "references": [
+      "第32回 問69",
+      "第33回 問50"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        69
+      ],
+      "33": [
+        50
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "神経：ALSの症候",
+    "roundCount": 2,
+    "questionCount": 2,
+    "references": [
+      "第30回 問53",
+      "第33回 問70"
+    ],
+    "byRound": {
+      "30": [
+        53
+      ],
+      "31": [],
+      "32": [],
+      "33": [
+        70
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "精神：パニック障害",
+    "roundCount": 2,
+    "questionCount": 2,
+    "references": [
+      "第32回 問68",
+      "第34回 問50"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        68
+      ],
+      "33": [],
+      "34": [
+        50
+      ]
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "細胞：核酸の性質",
+    "roundCount": 2,
+    "questionCount": 2,
+    "references": [
+      "第30回 問24",
+      "第32回 問24"
+    ],
+    "byRound": {
+      "30": [
+        24
+      ],
+      "31": [],
+      "32": [
+        24
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "腫瘍：乳癌",
+    "roundCount": 2,
+    "questionCount": 2,
+    "references": [
+      "第32回 問70",
+      "第34回 問55"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        70
+      ],
+      "33": [],
+      "34": [
+        55
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "腫瘍：膵癌の危険因子",
+    "roundCount": 2,
+    "questionCount": 2,
+    "references": [
+      "第32回 問67",
+      "第34回 問53"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        67
+      ],
+      "33": [],
+      "34": [
+        53
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "血液：急性骨髄性白血病",
+    "roundCount": 2,
+    "questionCount": 2,
+    "references": [
+      "第30回 問57",
+      "第32回 問53"
+    ],
+    "byRound": {
+      "30": [
+        57
+      ],
+      "31": [],
+      "32": [
+        53
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "運動器：変形性関節症の画像",
+    "roundCount": 2,
+    "questionCount": 2,
+    "references": [
+      "第30回 問49",
+      "第33回 問64"
+    ],
+    "byRound": {
+      "30": [
+        49
+      ],
+      "31": [],
+      "32": [],
+      "33": [
+        64
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "静脈：流入先",
+    "roundCount": 2,
+    "questionCount": 2,
+    "references": [
+      "第30回 問19",
+      "第31回 問19"
+    ],
+    "byRound": {
+      "30": [
+        19
+      ],
+      "31": [
+        19
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "C6神経根障害：筋力低下",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問88"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        88
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "C6神経根障害：腱反射",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問87"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        87
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "S1神経根障害：底屈と感覚",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問87"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        87
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "アニサキス症：内視鏡治療",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問90"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        90
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "アニサキス症：生食と発症予防",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問89"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        89
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "パーキンソン病：顔貌と寡動",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問85"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        85
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "上腕骨顆上骨折：受傷機転",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問83"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        83
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "上腕骨顆上骨折：正中神経障害",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問84"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        84
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "乳癌：しこりの画像検査",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問89"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        89
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "乳癌：組織による確定診断",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問90"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        90
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "代謝：HbA1cの意味",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問63"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        63
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "代謝：疾患と代謝異常",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問34"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        34
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "代謝：疾患と沈着物",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問35"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        35
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "代謝：痛風の病態",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問68"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        68
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "代謝：糖尿病の細小血管障害",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問60"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        60
+      ]
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "代謝：糖質と貯蔵",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問27"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        27
+      ]
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "代謝：脂質の性質",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問27"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        27
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "体温：放熱機序",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問27"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        27
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "体温：正常な変動",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問27"
+    ],
+    "byRound": {
+      "30": [
+        27
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "免疫：HIVの標的細胞",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問37"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        37
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "免疫：IV型アレルギー",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問63"
+    ],
+    "byRound": {
+      "30": [
+        63
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "免疫：IV型アレルギー",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問37"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        37
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "免疫：アナフィラキシー",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問56"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        56
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "免疫：初感染の抗体応答",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問37"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        37
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "免疫：抗原提示細胞",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問37"
+    ],
+    "byRound": {
+      "30": [
+        37
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "免疫：担当細胞",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問31"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        31
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "内分泌：インスリンの作用",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問29"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        29
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "内分泌：バソプレシンの作用",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問29"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        29
+      ]
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "内分泌：プロラクチン",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問28"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        28
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "内分泌：器官とホルモン",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問26"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        26
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "内分泌：甲状腺の構造",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問21"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        21
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "内分泌：甲状腺機能低下",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問64"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        64
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "内分泌：症状との対応",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問61"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        61
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "内分泌：糖質コルチコイドの作用",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問28"
+    ],
+    "byRound": {
+      "30": [
+        28
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "内分泌：膵島と分泌細胞",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問19"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        19
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "内分泌：褐色細胞腫",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問62"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        62
+      ]
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "加齢：生理機能の変化",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問29"
+    ],
+    "byRound": {
+      "30": [
+        29
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "加齢：細胞寿命",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問30"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        30
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "動脈：内転筋管の通過構造",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問17"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        17
+      ]
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "動脈：外頸動脈の分枝",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問18"
+    ],
+    "byRound": {
+      "30": [
+        18
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "呼吸器：気管支拡張症",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問54"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        54
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "呼吸器：鼻腔の構造",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問20"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        20
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "呼吸筋：横隔膜の構造",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問16"
+    ],
+    "byRound": {
+      "30": [
+        16
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "呼吸：呼吸運動の調節",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問26"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        26
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "呼吸：肺気量の区分",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問26"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        26
+      ]
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "呼吸：酸素飽和度",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問26"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        26
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "変形性膝関節症：鑑別に必要な診察",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問87"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        87
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "外傷：損傷の発生機序",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問52"
+    ],
+    "byRound": {
+      "30": [
+        52
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "女性疾患：子宮筋腫",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問58"
+    ],
+    "byRound": {
+      "30": [
+        58
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "小児：脳性麻痺",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問51"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        51
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "循環器：不整脈の予後",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問61"
+    ],
+    "byRound": {
+      "30": [
+        61
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "循環器：冠攣縮性狭心症",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問57"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        57
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "循環器：心房細動と塞栓",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問56"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        56
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "循環器：心筋梗塞の検査",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問62"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        62
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "循環器：狭心症と心筋梗塞",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問68"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        68
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "循環器：除細動適応",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問60"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        60
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "循環器：高血圧の管理",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問59"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        59
+      ]
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "循環障害：DICの機序",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問35"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        35
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "循環障害：血栓形成の条件",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問35"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        35
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "循環障害：静脈血栓の塞栓先",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問36"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        36
+      ]
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "循環：刺激伝導系",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問24"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        24
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "循環：肺循環の血流",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問25"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        25
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "循環：血管の機能",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問25"
+    ],
+    "byRound": {
+      "30": [
+        25
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "循環：部位ごとの血圧",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問25"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        25
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "急性白血病：出血と微熱",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問87"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        87
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "急性白血病：血液像",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問88"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        88
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "恒常性：ホメオスタシス",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問28"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        28
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "恒常性：日内リズム",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問32"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        32
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "感染：DNAウイルス",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問34"
+    ],
+    "byRound": {
+      "30": [
+        34
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "感染：かぜ症候群",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問70"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        70
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "感染：アデノウイルス",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問68"
+    ],
+    "byRound": {
+      "30": [
+        68
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "感染：ノロウイルスの感染防止",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問49"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        49
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "感染：ワクチン予防",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問67"
+    ],
+    "byRound": {
+      "30": [
+        67
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "感染：媒介生物",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問65"
+    ],
+    "byRound": {
+      "30": [
+        65
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "感染：帯状疱疹の予防",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問49"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        49
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "感染：抗酸菌感染症",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問53"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        53
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "感染：水痘の症状",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問52"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        52
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "感染：真菌性肺炎",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問64"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        64
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "感染：細菌感染症",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問53"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        53
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "感染：非結核性抗酸菌症",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問59"
+    ],
+    "byRound": {
+      "30": [
+        59
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "感覚器：眼球の構造",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問23"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        23
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "感覚：味覚伝導",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問23"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        23
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "感覚：視覚の中継",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問32"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        32
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "感覚：視覚伝導路",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問20"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        20
+      ]
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "感覚：近見反応",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問32"
+    ],
+    "byRound": {
+      "30": [
+        32
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "栄養：ビタミンB1欠乏",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問59"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        59
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "椎間板ヘルニア：膀胱直腸障害",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問88"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        88
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "気胸：胸痛と画像検査",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問89"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        89
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "消化器：アルコール性肝障害",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問54"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        54
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "消化器：急性膵炎",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問66"
+    ],
+    "byRound": {
+      "30": [
+        66
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "消化器：炎症性腸疾患",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問59"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        59
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "消化器：膵管の開口",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問21"
+    ],
+    "byRound": {
+      "30": [
+        21
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "消化管：口腔の構造",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問19"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        19
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "消化管：結腸の特徴",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問20"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        20
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "消化管：胃の構造",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問21"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        21
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "消化管：食道の位置と構造",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問20"
+    ],
+    "byRound": {
+      "30": [
+        20
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "消化：大腸の機能",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問27"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        27
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "消化：栄養素の吸収",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問25"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        25
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "消化：消化液と酵素",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問26"
+    ],
+    "byRound": {
+      "30": [
+        26
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "消化：肝臓の機能",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問24"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        24
+      ]
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "炎症：巨細胞の由来",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問37"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        37
+      ]
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "炎症：肉芽腫性炎",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問36"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        36
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "生殖器：卵巣",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問18"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        18
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "生殖器：男性生殖器",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問18"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        18
+      ]
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "生殖：卵胞期の変化",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問30"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        30
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "疲労骨折：反復負荷と骨皮質",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問83"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        83
+      ]
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "疾病：全身性疾患",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問33"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        33
+      ]
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "疾病：症状と経過",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問33"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        33
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "病因：パーキンソン病の原因",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問33"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        33
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "病因：性差と疾患",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問34"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        34
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "病因：遺伝性疾患",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問33"
+    ],
+    "byRound": {
+      "30": [
+        33
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "症候：疾患との対応",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問69"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        69
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "発達：ADHDの特徴",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問64"
+    ],
+    "byRound": {
+      "30": [
+        64
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "皮膚：組織構造",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問23"
+    ],
+    "byRound": {
+      "30": [
+        23
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "眼：後天性失明の原因",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問62"
+    ],
+    "byRound": {
+      "30": [
+        62
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "神経根障害：頸部誘発テスト",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問85"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        85
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "神経：L5神経根の所見",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問63"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        63
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "神経：ギラン・バレー症候群",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問51"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        51
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "神経：パーキンソン病の振戦",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問54"
+    ],
+    "byRound": {
+      "30": [
+        54
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "神経：パーキンソン病の症候",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問69"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        69
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "神経：レビー小体型認知症",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問70"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        70
+      ]
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "神経：レム睡眠",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問31"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        31
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "神経：一過性脳虚血発作",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問69"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        69
+      ]
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "神経：上肢神経の走行",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問15"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        15
+      ]
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "神経：交感神経の構造",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問23"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        23
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "神経：交連線維",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問22"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        22
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "神経：仙骨神経叢の分枝",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問21"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        21
+      ]
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "神経：大脳皮質の機能局在",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問31"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        31
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "神経：手根管症候群の原因",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問61"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        61
+      ]
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "神経：痛覚伝導路",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問22"
+    ],
+    "byRound": {
+      "30": [
+        22
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "神経：脊髄の位置関係",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問15"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        15
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "神経：脳出血の好発部位",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問55"
+    ],
+    "byRound": {
+      "30": [
+        55
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "神経：脳波の特徴",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問30"
+    ],
+    "byRound": {
+      "30": [
+        30
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "神経：脳神経と神経節",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問22"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        22
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "神経：腕神経叢の分枝",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問22"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        22
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "神経：認知症と人格変化",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問68"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        68
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "神経：髄膜の構造",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問21"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        21
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "筋：収縮とATP",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問31"
+    ],
+    "byRound": {
+      "30": [
+        31
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "筋：収縮タンパク質",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問30"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        30
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "筋：筋細胞の構造",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問15"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        15
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "筋：腹筋の構造",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問16"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        16
+      ]
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "筋：運動単位",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問32"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        32
+      ]
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "筋：頸部筋",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問19"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        19
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "筋：骨格筋収縮",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問30"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        30
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "筋：骨盤隔膜",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問17"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        17
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "精神：パニック発作",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問51"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        51
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "精神：神経性やせ症",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問51"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        51
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "細胞：分裂時の変化",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問15"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        15
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "細胞：接着装置",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問23"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        23
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "網膜剥離：視野欠損",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問90"
+    ],
+    "byRound": {
+      "30": [
+        90
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "網膜剥離：飛蚊症",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問89"
+    ],
+    "byRound": {
+      "30": [
+        89
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "緊張性気胸：循環障害と処置",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問90"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        90
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "老化：細胞老化",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問33"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        33
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "脳梗塞：優位半球と言語",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問83"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        83
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "腎：ネフローゼの病態",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問58"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        58
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "腎：ネフローゼの診断",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問60"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        60
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "腎：二次性ネフローゼ",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問58"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        58
+      ]
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "腎：尿の組成",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問28"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        28
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "腎：急性糸球体腎炎",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問50"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        50
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "腎：糸球体ろ過の調節",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問28"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        28
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "腎：腎前性腎不全の原因",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問60"
+    ],
+    "byRound": {
+      "30": [
+        60
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "腕神経叢損傷：検査の選択",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問83"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        83
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "腕神経叢損傷：複数神経の障害",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問84"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        84
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "腫瘍：HPVと発癌",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問38"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        38
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "腫瘍：TNM分類",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問38"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        38
+      ]
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "腫瘍：前癌病変",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問38"
+    ],
+    "byRound": {
+      "30": [
+        38
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "腫瘍：大腸癌",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問69"
+    ],
+    "byRound": {
+      "30": [
+        69
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "腫瘍：微生物と発癌",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問38"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        38
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "腫瘍：悪性骨腫瘍",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問64"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        64
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "病理学概論",
+    "theme": "腫瘍：死亡統計",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問38"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        38
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "腫瘍：肺癌の浸潤症状",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問57"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        57
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "腫瘍：胸膜中皮腫の危険因子",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問58"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        58
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "腫瘍：膵癌",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問60"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        60
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "腱板損傷：外転保持と徒手検査",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問85"
+    ],
+    "byRound": {
+      "30": [
+        85
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "腱板損傷：画像検査の選択",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問86"
+    ],
+    "byRound": {
+      "30": [
+        86
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "膵癌：検査の選択",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問88"
+    ],
+    "byRound": {
+      "30": [
+        88
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "膵癌：背部痛と体重減少",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問87"
+    ],
+    "byRound": {
+      "30": [
+        87
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "自律神経：副交感神経の作用",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問29"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        29
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "自律神経：涙腺の神経節",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問22"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        22
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "血液：出血性素因",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問57"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        57
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "血液：汎血球減少の病因",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問56"
+    ],
+    "byRound": {
+      "30": [
+        56
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "血液：血友病",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問67"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        67
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "血液：血小板減少性紫斑病",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問67"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        67
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "血液：血漿の組成",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問24"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        24
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "生理学",
+    "theme": "血液：赤血球の機能",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問25"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        25
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "遅発性尺骨神経麻痺：外反肘",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問85"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        85
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "遅発性尺骨神経麻痺：小指の感覚",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問86"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        86
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "運動器：スポーツ障害の部位",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問63"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        63
+      ]
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "運動器：上肢筋の作用",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問17"
+    ],
+    "byRound": {
+      "30": [
+        17
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "運動器：下腿筋腱の走行",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問18"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        18
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "運動器：中殿筋機能低下",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問66"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        66
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "運動器：側弯症の所見",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問62"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        62
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "運動器：前腕屈筋の構造",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問17"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        17
+      ],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "運動器：変形性股関節症の治療",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第34回 問66"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": [
+        66
+      ]
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "運動器：肘内障",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問52"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        52
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "運動器：股関節形成不全",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問63"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        63
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "運動器：骨化性筋炎の原因",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問51"
+    ],
+    "byRound": {
+      "30": [
+        51
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "過活動膀胱：尿意切迫と感染除外",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問89"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        89
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "骨代謝：くる病の治療",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問50"
+    ],
+    "byRound": {
+      "30": [
+        50
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "臨床医学各論",
+    "theme": "骨代謝：骨粗鬆症の骨折",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問65"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        65
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "骨格：下肢骨",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問16"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        16
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "骨格：胸郭の構成",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第31回 問16"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [
+        16
+      ],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "骨格：頭蓋冠",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第33回 問17"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [],
+      "33": [
+        17
+      ],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "骨格：頸椎の形態",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第30回 問15"
+    ],
+    "byRound": {
+      "30": [
+        15
+      ],
+      "31": [],
+      "32": [],
+      "33": [],
+      "34": []
+    }
+  },
+  {
+    "subject": "解剖学",
+    "theme": "骨格：骨盤の分界線",
+    "roundCount": 1,
+    "questionCount": 1,
+    "references": [
+      "第32回 問16"
+    ],
+    "byRound": {
+      "30": [],
+      "31": [],
+      "32": [
+        16
+      ],
+      "33": [],
+      "34": []
+    }
+  }
+]
